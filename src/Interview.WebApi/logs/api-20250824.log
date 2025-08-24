@@ -1,0 +1,299 @@
+2025-08-24 09:40:49.457 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 09:40:49.551 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 09:40:53.713 +05:30 [INF] HTTP GET / responded 404 in 32.7572 ms
+2025-08-24 09:46:32.619 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 27071.1900 ms
+2025-08-24 09:46:37.919 +05:30 [INF] HTTP GET /api/questions responded 302 in 11.1552 ms
+2025-08-24 09:46:37.922 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1048 ms
+2025-08-24 09:47:55.047 +05:30 [INF] HTTP GET /api/questions responded 302 in 1.6143 ms
+2025-08-24 09:47:55.050 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.0786 ms
+2025-08-24 09:48:00.833 +05:30 [INF] HTTP GET /api/questions responded 302 in 1.1833 ms
+2025-08-24 09:48:00.842 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1370 ms
+2025-08-24 09:48:16.115 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.5340 ms
+2025-08-24 09:48:16.123 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.2571 ms
+2025-08-24 09:48:34.380 +05:30 [INF] Saved recording D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\App_Data\recordings\20250824041834-190ebbbada83422d9335c79846bad096-recording-1756009110311.webm (video/webm) size=70679
+2025-08-24 09:48:34.634 +05:30 [INF] HTTP POST /api/recordings responded 201 in 4301.8648 ms
+2025-08-24 09:48:40.345 +05:30 [INF] HTTP GET /api/aiproviders responded 302 in 1.0227 ms
+2025-08-24 09:48:40.348 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.0823 ms
+2025-08-24 09:49:24.038 +05:30 [INF] HTTP GET /api/aiproviders responded 302 in 0.3953 ms
+2025-08-24 09:49:24.082 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1306 ms
+2025-08-24 09:49:37.838 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.4497 ms
+2025-08-24 09:49:37.847 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.0792 ms
+2025-08-24 09:50:11.199 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.3605 ms
+2025-08-24 09:50:11.219 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1170 ms
+2025-08-24 09:51:59.063 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.3462 ms
+2025-08-24 09:51:59.070 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1517 ms
+2025-08-24 09:53:08.149 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.3969 ms
+2025-08-24 09:53:08.153 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1482 ms
+2025-08-24 09:53:29.278 +05:30 [INF] HTTP GET /api/questions responded 302 in 0.1927 ms
+2025-08-24 09:53:29.301 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.7773 ms
+2025-08-24 10:02:04.317 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 34.7770 ms
+2025-08-24 10:02:23.958 +05:30 [INF] HTTP GET /api/Questions responded 302 in 0.3544 ms
+2025-08-24 10:02:23.988 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.0713 ms
+2025-08-24 10:10:48.340 +05:30 [INF] HTTP GET /api/Questions responded 302 in 0.2328 ms
+2025-08-24 10:10:48.344 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1054 ms
+2025-08-24 10:15:27.813 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 10:15:27.879 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 10:15:30.271 +05:30 [INF] HTTP GET / responded 404 in 1261.1941 ms
+2025-08-24 10:16:04.004 +05:30 [INF] HTTP GET /api/questions responded 200 in 8114.5763 ms
+2025-08-24 10:16:27.030 +05:30 [INF] HTTP GET /api/questions responded 200 in 3929.2573 ms
+2025-08-24 10:16:35.965 +05:30 [INF] HTTP GET /api/questions responded 200 in 23.6027 ms
+2025-08-24 10:16:41.316 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 46.2323 ms
+2025-08-24 10:17:42.268 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 14.0229 ms
+2025-08-24 10:23:10.697 +05:30 [INF] HTTP GET /api/questions responded 200 in 88.9232 ms
+2025-08-24 10:24:04.138 +05:30 [INF] HTTP GET /api/questions responded 200 in 14.4276 ms
+2025-08-24 10:24:13.303 +05:30 [INF] HTTP GET /api/interviews responded 200 in 28.6684 ms
+2025-08-24 10:25:10.089 +05:30 [INF] HTTP GET /api/interviews responded 200 in 34.4108 ms
+2025-08-24 11:11:48.561 +05:30 [INF] HTTP GET /api/interviews responded 200 in 64.7795 ms
+2025-08-24 11:13:35.067 +05:30 [INF] HTTP GET /api/interviews responded 200 in 13.5883 ms
+2025-08-24 11:20:19.201 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:20:19.251 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:20:22.006 +05:30 [INF] HTTP GET / responded 404 in 1711.9959 ms
+2025-08-24 11:20:45.645 +05:30 [INF] HTTP GET /api/interviews responded 200 in 305.4342 ms
+2025-08-24 11:21:51.719 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at Interview.Infrastructure.Interviews.InterviewService.CreateAsync(CreateInterviewRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 54
+   at Interview.WebApi.Controllers.InterviewsController.Create(CreateInterviewRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 16
+   at lambda_method187(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:21:51.824 +05:30 [ERR] HTTP POST /api/interviews responded 500 in 1105.1012 ms
+2025-08-24 11:24:33.865 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at Interview.Infrastructure.Interviews.InterviewService.CreateAsync(CreateInterviewRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 54
+   at Interview.WebApi.Controllers.InterviewsController.Create(CreateInterviewRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 16
+   at lambda_method187(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:24:33.870 +05:30 [ERR] HTTP POST /api/interviews responded 500 in 78418.2240 ms
+2025-08-24 11:24:47.190 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:24:47.208 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 356.3344 ms
+2025-08-24 11:24:51.365 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:24:51.374 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 221.9731 ms
+2025-08-24 11:25:35.655 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:25:35.669 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 254.2078 ms
+2025-08-24 11:27:41.615 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:27:41.621 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 109.0606 ms
+2025-08-24 11:29:57.921 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:29:57.986 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 111185.3358 ms
+2025-08-24 11:35:21.844 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method310(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method314(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:35:22.014 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 1710.1934 ms
+2025-08-24 11:37:44.193 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:37:44.293 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:37:47.279 +05:30 [INF] HTTP GET / responded 404 in 1522.1093 ms
+2025-08-24 11:37:52.250 +05:30 [ERR] Unhandled exception at /api/interviews
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Interview -> InterviewSummaryDto
+Interview.Domain.Entities.Interview -> Interview.Application.Interviews.Dto.InterviewSummaryDto
+   at lambda_method182(Closure, Object, InterviewSummaryDto, ResolutionContext)
+   at System.Linq.Enumerable.SelectListIterator`2.Fill(ReadOnlySpan`1 source, Span`1 destination, Func`2 func)
+   at System.Linq.Enumerable.SelectListIterator`2.ToList()
+   at Interview.Infrastructure.Interviews.InterviewService.ListAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Interviews\InterviewService.cs:line 62
+   at Interview.WebApi.Controllers.InterviewsController.List(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\InterviewsController.cs:line 30
+   at lambda_method168(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-24 11:37:52.304 +05:30 [ERR] HTTP GET /api/interviews responded 500 in 6886.4457 ms
+2025-08-24 11:43:14.492 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:43:14.593 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:43:18.062 +05:30 [INF] HTTP GET / responded 404 in 1969.3092 ms
+2025-08-24 11:43:27.788 +05:30 [INF] HTTP GET /api/interviews responded 200 in 12083.6758 ms
+2025-08-24 11:44:43.684 +05:30 [INF] EMAIL -> snknamdev@gmail.com
+SUBJECT: Interview invite: Asp.net Interview
+BODY:
+Hello Shiv,<br/>Your interview is scheduled at 2025-08-25 05:51:22Z.<br/>Join link: <a href="https://localhost:7177/Candidate/Join?token=ODQ4MGFlODIzY2JjNDAwYWJhODFlNzk2ZWI3ZTkyOTV8c25rbmFtZGV2QGdtYWlsLmNvbXwxNzU2MDI2ODUxfGRkSEx1eHJEbHRQOEY3NWJPY1ZOWVBKWjYwdFJiZ1ZUVzZiamNjTzRDL3M9">https://localhost:7177/Candidate/Join?token=ODQ4MGFlODIzY2JjNDAwYWJhODFlNzk2ZWI3ZTkyOTV8c25rbmFtZGV2QGdtYWlsLmNvbXwxNzU2MDI2ODUxfGRkSEx1eHJEbHRQOEY3NWJPY1ZOWVBKWjYwdFJiZ1ZUVzZiamNjTzRDL3M9</a>
+2025-08-24 11:45:09.059 +05:30 [INF] HTTP POST /api/interviews/8480ae82-3cbc-400a-ba81-e796eb7e9295/invite responded 200 in 84274.8674 ms
+2025-08-24 11:45:12.953 +05:30 [INF] HTTP GET /api/interviews responded 200 in 1738.2186 ms
+2025-08-24 11:48:05.167 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:48:05.244 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:48:06.952 +05:30 [INF] HTTP GET / responded 404 in 396.7557 ms
+2025-08-24 11:48:31.658 +05:30 [INF] HTTP GET /api/questions responded 401 in 57.6259 ms
+2025-08-24 11:49:58.921 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 109.3724 ms
+2025-08-24 11:50:35.720 +05:30 [INF] HTTP GET /api/Candidate/validate responded 200 in 18604.9337 ms
+2025-08-24 11:54:12.461 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:54:12.526 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:54:14.310 +05:30 [INF] HTTP GET / responded 404 in 165.8115 ms
+2025-08-24 11:58:01.951 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-24 11:58:02.019 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-24 11:58:03.461 +05:30 [INF] HTTP GET / responded 404 in 99.6627 ms
+2025-08-24 11:58:28.814 +05:30 [INF] HTTP GET /api/candidate/validate responded 200 in 6566.4143 ms

@@ -1,0 +1,15 @@
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\bin\Debug\net8.0\Interview.Application.deps.json
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\bin\Debug\net8.0\Interview.Application.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\bin\Debug\net8.0\Interview.Application.pdb
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\bin\Debug\net8.0\Interview.Domain.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\bin\Debug\net8.0\Interview.Domain.pdb
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.csproj.AssemblyReference.cache
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.AssemblyInfoInputs.cache
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.AssemblyInfo.cs
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.csproj.CoreCompileInputs.cache
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Intervie.6E3463C0.Up2Date
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\refint\Interview.Application.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\Interview.Application.pdb
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Application\obj\Debug\net8.0\ref\Interview.Application.dll

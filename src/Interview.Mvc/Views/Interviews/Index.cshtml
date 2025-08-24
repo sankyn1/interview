@@ -1,0 +1,40 @@
+﻿@using Interview.Application.Interviews.Dto
+@model IEnumerable<InterviewSummaryDto>
+@{
+    ViewData["Title"] = "Interviews";
+}
+@section PageHeader {
+    <div class="page-header"><div class="page-title">Interviews</div></div>
+}
+@if (TempData["InviteLink"] is string link)
+{
+    <div class="alert alert-success">Invite link: <a href="@link" target="_blank">@link</a></div>
+}
+<div class="card p-3">
+    <div class="d-flex justify-content-between mb-3">
+        <h5 class="mb-0">Scheduled</h5>
+        <a class="btn btn-primary" asp-action="Create">New</a>
+    </div>
+    <table class="table align-middle">
+        <thead><tr><th>Title</th><th>Candidate</th><th>Starts (UTC)</th><th>Dur</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var i in Model)
+            {
+                <tr>
+                    <td>@i.Title</td>
+                    <td>@i.CandidateName</td>
+                    <td>@i.StartsUtc:u</td>
+                    <td>@i.DurationMinutes min</td>
+                    <td>@i.Status</td>
+                    <td>
+                        <form asp-action="Invite" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@i.Id" />
+                            <button class="btn btn-sm btn-outline-secondary" type="submit">Invite</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,35 @@
+﻿@model Interview.Mvc.Models.Interview.AiGenerateResultVm
+<div class="border rounded p-2">
+    <div class="small text-secondary mb-2">
+        Provider: <strong>@Model.ProviderName</strong> • Model: <strong>@Model.Model</strong> • Tokens: @Model.EstimatedTokens
+    </div>
+    @if (Model.Questions.Count == 0)
+    {
+        <div class="empty">No AI questions returned.</div>
+    }
+    else
+    {
+        <ol class="mb-0">
+            @foreach (var q in Model.Questions)
+            {
+                <li class="mb-3">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="me-2">
+                            <div class="fw-medium">@q.Text</div>
+                            <div class="small text-secondary">Type: @q.Type • Difficulty: @q.Difficulty</div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-sm btn-outline-primary" type="button" onclick="insertToNotes('@q.Text'.replace(/'/g,'&#39;'))">
+                                <i class="bi bi-journal-plus"></i> Insert to Notes
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary" type="button" onclick="askFollowUp('@q.Text'.replace(/'/g,'&#39;'))">
+                                <i class="bi bi-question-circle"></i> Follow‑up
+                            </button>
+                        </div>
+                    </div>
+                    <details class="mt-1"><summary class="small">Reference answer</summary><div>@q.ReferenceAnswer</div></details>
+                </li>
+            }
+        </ol>
+    }
+</div>

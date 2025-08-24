@@ -1,0 +1,63 @@
+﻿@{
+    var title = ViewData["Title"] as string ?? "Interview";
+}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>@title — Interview</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="~/css/site.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="app-shell w-100">
+        <aside class="sidebar" id="sidebar">
+            <partial name="_Sidebar" />
+        </aside>
+        <section class="main">
+            <header class="topbar">
+                <partial name="_Topbar" />
+            </header>
+
+            <main class="container-fluid content">
+                @RenderSection("PageHeader", required: false)
+                @RenderBody()
+            </main>
+
+            <footer class="footer">
+                <partial name="_Footer" />
+            </footer>
+        </section>
+    </div>
+
+    <partial name="_Toasts" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Mobile sidebar toggle
+        const sidebar = document.getElementById('sidebar');
+        document.getElementById('btnSidebar')?.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+        });
+
+        // Theme toggle
+        const html = document.documentElement;
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        document.getElementById('btnTheme')?.addEventListener('click', () => {
+            const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        });
+
+        // Show TempData toast if exists
+        const tempMsg = '@(TempData["Message"] ?? "")';
+        if (tempMsg) showToast(tempMsg, 'success');
+    </script>
+    @RenderSection("Scripts", required: false)
+    @inject Microsoft.Extensions.Configuration.IConfiguration Config
+    <script>window.API_BASE='@(Config["Api:BaseUrl"] ?? "https://localhost:7173")';</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor Ctx
+@functions {
+    string Active(string controller, string? action = null)
+    {
+        var route = ViewContext.RouteData.Values;
+        var c = (route["controller"]?.ToString() ?? "").ToLowerInvariant();
+        var a = (route["action"]?.ToString() ?? "").ToLowerInvariant();
+        var wantC = controller.ToLowerInvariant();
+        var wantA = action?.ToLowerInvariant();
+        return wantA is null ? (c == wantC ? "active" : "") : (c == wantC && a == wantA ? "active" : "");
+    }
+    bool HasRole(string r)
+    {
+        var roles = (Ctx.HttpContext?.Request.Cookies["ui_roles"] ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        return roles.Any(x => string.Equals(x, r, StringComparison.OrdinalIgnoreCase));
+    }
+}
+@{
+    var email = Ctx.HttpContext?.Request.Cookies["ui_email"];
+    var isAuth = !string.IsNullOrWhiteSpace(Ctx.HttpContext?.Request.Cookies["auth_token"]);
+    var isSuper = HasRole("SuperAdmin");
+    var isHR = HasRole("HR");
+    var isInterv = HasRole("Interviewer");
+    var isCand = HasRole("Candidate");
+}
+
+<div class="brand d-flex align-items-center gap-2 px-3 py-2">
+    <i class="bi bi-grid-1x2 text-primary fs-4"></i>
+    <span class="fw-semibold">Interview</span>
+</div>
+
+<div class="menu-group">Main</div>
+<nav class="nav flex-column px-2">
+    <a class="nav-link @Active("Home", "Index")" asp-controller="Home" asp-action="Index">
+        <i class="bi bi-house-door"></i><span class="ms-2">Dashboard</span>
+    </a>
+
+    @if (isHR || isSuper)
+    {
+        <a class="nav-link @Active("Interviews", "Index")" asp-controller="Interviews" asp-action="Index">
+            <i class="bi bi-calendar-event"></i><span class="ms-2">Interviews</span>
+        </a>
+        <a class="nav-link @Active("Questions", "Index")" asp-controller="Questions" asp-action="Index">
+            <i class="bi bi-card-checklist"></i><span class="ms-2">Question Bank</span>
+        </a>
+    }
+
+    @if (isInterv || isSuper)
+    {
+        <a class="nav-link @Active("Interview", "Live")" asp-controller="Interview" asp-action="Live">
+            <i class="bi bi-people"></i><span class="ms-2">Live Interview</span>
+        </a>
+    }
+
+    @if (isCand)
+    {
+        <a class="nav-link @Active("Candidate", "Join")" asp-controller="Candidate" asp-action="Join">
+            <i class="bi bi-camera-video"></i><span class="ms-2">Join Interview</span>
+        </a>
+    }
+</nav>
+
+@if (isSuper)
+{
+    <div class="menu-group">Admin</div>
+    <nav class="nav flex-column px-2">
+        <a class="nav-link @Active("AdminAi", "Index")" asp-controller="AdminAi" asp-action="Index">
+            <i class="bi bi-cpu"></i><span class="ms-2">AI Providers</span>
+        </a>
+    </nav>
+}

@@ -1,0 +1,58 @@
+﻿@model IReadOnlyList<Interview.Mvc.Models.Ai.AiProviderVm>
+@{
+    ViewData["Title"] = "AI Providers";
+}
+@section PageHeader {
+    <div class="page-header">
+        <div>
+            <div class="page-title">AI Providers</div>
+            <div class="text-secondary">Manage providers, models, and usage limits</div>
+        </div>
+        <a class="btn btn-success" href="@Url.Action("Create")"><i class="bi bi-plus-lg me-1"></i> New Provider</a>
+    </div>
+}
+<div class="card p-0 overflow-hidden">
+    <table class="table mb-0 align-middle">
+        <thead class="table-light">
+            <tr><th>Name</th><th>Kind</th><th>Model</th><th>Enabled</th><th>Limits (req/tokens)</th><th class="text-end">Actions</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model)
+            {
+                <tr>
+                    <td class="fw-medium">@p.Name</td>
+                    <td>@p.Kind</td>
+                    <td>@p.Model</td>
+                    <td>@(p.IsEnabled ? "Yes" : "No")</td>
+                    <td>@(p.MaxRequestsPerDay?.ToString() ?? "-") / @(p.MaxTokensPerDay?.ToString() ?? "-")</td>
+                    <td class="text-end">
+                        <a class="btn btn-sm btn-outline-primary" href="@Url.Action("Edit", new { id = p.Id })"><i class="bi bi-pencil"></i></a>
+                        <form asp-action="Toggle" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@p.Id" />
+                            <input type="hidden" name="enabled" value="@(!p.IsEnabled)" />
+                            <button class="btn btn-sm btn-outline-secondary" type="submit">@((p.IsEnabled) ? "Disable" : "Enable")</button>
+                        </form>
+                        <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#rotate-@p.Id">Rotate Key</button>
+                        <div class="modal fade" id="rotate-@p.Id" tabindex="-1">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form asp-action="RotateKey" method="post">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@p.Id" />
+                                        <div class="modal-header"><h5 class="modal-title">Rotate API key</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                                        <div class="modal-body">
+                                            <div class="mb-3"><label class="form-label">New API key</label><input name="newKey" class="form-control" required /></div>
+                                            <div class="text-secondary small">Stored encrypted at rest.</div>
+                                        </div>
+                                        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button><button class="btn btn-danger" type="submit">Rotate</button></div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

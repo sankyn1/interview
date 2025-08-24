@@ -1,0 +1,61 @@
+﻿@model Interview.Mvc.Models.Ai.CreateAiProviderVm
+@using Interview.Mvc.Models.Ai
+@{
+    ViewData["Title"] = "New AI Provider";
+}
+@section PageHeader {
+    <div class="page-header"><div class="page-title">New AI Provider</div></div>
+}
+<div class="card p-4">
+    <form asp-action="Create" method="post">
+        @Html.AntiForgeryToken()
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input asp-for="Name" class="form-control" />
+                <span class="text-danger" asp-validation-for="Name"></span>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Kind</label>
+                <select asp-for="Kind"
+                        asp-items="Html.GetEnumSelectList<AiProviderKind>()"
+                        class="form-select">
+                </select>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Model</label>
+                <input asp-for="Model" class="form-control" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">API Key</label>
+                <input asp-for="ApiKeyPlain" class="form-control" />
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Max req/day</label>
+                <input asp-for="MaxRequestsPerDay" class="form-control" type="number" />
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Max tokens/day</label>
+                <input asp-for="MaxTokensPerDay" class="form-control" type="number" />
+            </div>
+
+            <div class="col-12 form-check mt-2">
+                <input asp-for="IsEnabled" class="form-check-input" />
+                <label asp-for="IsEnabled" class="form-check-label">Enabled</label>
+            </div>
+        </div>
+
+        <div class="mt-4 d-flex gap-2">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn btn-outline-secondary" href="@Url.Action("Index")">Cancel</a>
+        </div>
+    </form>
+</div>
+@section Scripts {
+    <partial name="~/Views/Shared/_ValidationScriptsPartial.cshtml" />
+}

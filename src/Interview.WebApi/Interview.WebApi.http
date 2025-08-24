@@ -1,0 +1,6 @@
+@Interview.WebApi_HostAddress = http://localhost:5119
+
+GET {{Interview.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

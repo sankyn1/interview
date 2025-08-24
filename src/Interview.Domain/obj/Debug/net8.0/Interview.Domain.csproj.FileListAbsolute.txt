@@ -1,0 +1,11 @@
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\bin\Debug\net8.0\Interview.Domain.deps.json
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\bin\Debug\net8.0\Interview.Domain.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\bin\Debug\net8.0\Interview.Domain.pdb
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.AssemblyInfoInputs.cache
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.AssemblyInfo.cs
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.csproj.CoreCompileInputs.cache
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\refint\Interview.Domain.dll
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\Interview.Domain.pdb
+D:\manektech\R&D\MVCInterview\Interview\src\Interview.Domain\obj\Debug\net8.0\ref\Interview.Domain.dll

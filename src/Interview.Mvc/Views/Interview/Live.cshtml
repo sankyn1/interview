@@ -1,0 +1,307 @@
+﻿@model Interview.Mvc.Models.Interview.AiGenerateVm
+@using System.Text.Json
+@{
+    ViewData["Title"] = "Live Interview";
+    var providers = (IReadOnlyList<(Guid Id, string Name, string Kind, string Model)>)(ViewBag.Providers ?? Array.Empty<(Guid, string, string, string)>());
+}
+@section PageHeader {
+    <div class="page-header">
+        <div>
+            <div class="page-title">Live Interview</div>
+            <div class="text-secondary">AI‑assisted questions, notes, and coding</div>
+        </div>
+    </div>
+}
+<div class="row g-3">
+    <!-- Left: Notes + Code editor -->
+    <div class="col-lg-8">
+        <div class="card p-3 mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="mb-0">Notes</h5>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-sm btn-outline-secondary" type="button" id="btnNotesCopy"><i class="bi bi-clipboard"></i> Copy</button>
+                    <button class="btn btn-sm btn-outline-secondary" type="button" id="btnNotesClear"><i class="bi bi-eraser"></i> Clear</button>
+                    <button class="btn btn-sm btn-outline-secondary" type="button" id="btnNotesDownload"><i class="bi bi-download"></i> Download</button>
+                </div>
+            </div>
+            <textarea id="notes" class="form-control" rows="10" placeholder="Type or insert AI suggestions here..."></textarea>
+            <div class="small text-secondary mt-1">Tip: Use “Insert to Notes” on any AI suggestion to collect them here.</div>
+        </div>
+
+        <div class="card p-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="mb-0">Code Editor</h5>
+                <div class="d-flex gap-2">
+                    <select class="form-select form-select-sm" id="langSelect" style="width:auto;">
+                        <option value="csharp" selected>C#</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="sql">SQL</option>
+                        <option value="json">JSON</option>
+                    </select>
+                    <button class="btn btn-sm btn-outline-secondary" id="btnCodeCopy"><i class="bi bi-clipboard"></i> Copy</button>
+                    <button class="btn btn-sm btn-outline-secondary" id="btnCodeDownload"><i class="bi bi-download"></i> Download</button>
+                </div>
+            </div>
+            <div id="editor" style="height:380px;border:1px solid var(--border); border-radius:12px;"></div>
+        </div>
+        <div class="card p-3 mt-3">
+            <div class="d-flex align-items-center justify-content-between">
+                <h5 class="mb-0">Recording</h5>
+                <div class="d-flex gap-2">
+                    <select id="recType" class="form-select form-select-sm" style="width:auto;">
+                        <option value="audio" selected>Audio (mic)</option>
+                        <option value="screen">Screen + mic</option>
+                    </select>
+                    <button class="btn btn-sm btn-success" type="button" id="btnStartRec"><i class="bi bi-record-circle"></i> Start</button>
+                    <button class="btn btn-sm btn-danger" type="button" id="btnStopRec" disabled><i class="bi bi-stop-circle"></i> Stop</button>
+                </div>
+            </div>
+            <div class="small text-secondary mt-2">Status: <span id="recStatus">Idle</span> • Duration: <span id="recTimer">00:00</span></div>
+            <div class="small text-secondary mt-1">Saved after you stop. Uploads as WebM to the API.</div>
+        </div>
+
+    </div>
+
+    <!-- Right: AI panel -->
+    <div class="col-lg-4">
+        <div class="card p-3">
+            <h5 class="mb-3">AI Panel</h5>
+            <form asp-action="Generate" method="post" data-ajax="true" data-ajax-mode="replace" data-ajax-update="#aiResult" id="aiForm">
+                @Html.AntiForgeryToken()
+                <div class="mb-2">
+                    <label class="form-label">Technology</label>
+                    <input asp-for="Technology" class="form-control" />
+                </div>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <label class="form-label">Experience (yrs)</label>
+                        <input asp-for="ExperienceYears" type="number" class="form-control" />
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label">Difficulty</label>
+                        <select asp-for="Difficulty" class="form-select">
+                            <option value="easy">Easy</option>
+                            <option selected value="medium">Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label">Provider (optional)</label>
+                    <select asp-for="ProviderId" class="form-select">
+                        <option value="">Auto</option>
+                        @foreach (var p in providers)
+                        {
+                            <option value="@p.Id">@p.Name (@p.Kind) – @p.Model</option>
+                        }
+                    </select>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label">Context (resume/notes)</label>
+                    <textarea asp-for="Context" rows="3" class="form-control" id="Context"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Language</label>
+                    <input asp-for="Language" class="form-control" />
+                </div>
+                <div class="d-grid">
+                    <button class="btn btn-primary" type="submit"><i class="bi bi-magic me-1"></i> Generate</button>
+                </div>
+            </form>
+            <div id="aiResult" class="mt-3">
+                <div class="skeleton" style="height:120px;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-unobtrusive-ajax@3.2.6/jquery.unobtrusive-ajax.min.js"></script>
+
+    <script>
+        // Notes toolbar
+        const notesEl = document.getElementById('notes');
+        document.getElementById('btnNotesCopy').addEventListener('click', async () => {
+          await navigator.clipboard.writeText(notesEl.value || '');
+        });
+        document.getElementById('btnNotesClear').addEventListener('click', () => { notesEl.value = ''; });
+        document.getElementById('btnNotesDownload').addEventListener('click', () => {
+          const blob = new Blob([notesEl.value || ''], { type: 'text/plain;charset=utf-8' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob); a.download = 'interview-notes.txt'; a.click();
+          URL.revokeObjectURL(a.href);
+        });
+
+        // Expose insert function for partial
+        window.insertToNotes = function (text) {
+          if (!text) return;
+          const sep = notesEl.value && !notesEl.value.endsWith('\n') ? '\n' : '';
+          notesEl.value = (notesEl.value || '') + sep + text + '\n';
+          notesEl.scrollTop = notesEl.scrollHeight;
+        };
+
+        // Follow-up: posts to /Interview/FollowUp using current form fields + selected question
+        window.askFollowUp = function (questionText) {
+          const form = document.getElementById('aiForm');
+          const data = {
+            __RequestVerificationToken: form.querySelector('input[name="__RequestVerificationToken"]').value,
+            providerId: form.querySelector('select[name="ProviderId"]').value,
+            technology: form.querySelector('input[name="Technology"]').value || '.NET',
+            experienceYears: form.querySelector('input[name="ExperienceYears"]').value || 3,
+            difficulty: form.querySelector('select[name="Difficulty"]').value || 'medium',
+            context: `Follow-up needed for: ${questionText}\n\nNotes:\n${document.getElementById('notes').value || ''}`
+          };
+
+          $.ajax({
+            url: '@Url.Action("FollowUp", "Interview")',
+            method: 'POST',
+            data: data,
+            success: function (html) { $('#aiResult').html(html); },
+            error: function () { window.location = '@Url.Action("Status", "Error", new { code = 500 })'; }
+          });
+        };
+    </script>
+    <script>
+        let mediaRecorder, chunks = [];
+        let startTime = 0, timerInterval;
+        let mixedStream;
+
+        function formatTime(sec) {
+          const m = Math.floor(sec/60).toString().padStart(2,'0');
+          const s = Math.floor(sec%60).toString().padStart(2,'0');
+          return `${m}:${s}`;
+        }
+
+        function startTimer(){
+          startTime = Date.now();
+          timerInterval = setInterval(()=> {
+            const sec = (Date.now() - startTime)/1000;
+            $('#recTimer').text(formatTime(sec));
+          }, 500);
+        }
+        function stopTimer(){ clearInterval(timerInterval); }
+
+        async function getStream(type){
+          const mic = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+          if (type === 'audio') return mic;
+
+          // screen + mic
+          const screen = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
+          const ctx = new AudioContext();
+          const dest = ctx.createMediaStreamDestination();
+          // mix mic + screen audio if available
+          const micSource = ctx.createMediaStreamSource(mic);
+          micSource.connect(dest);
+          try {
+            const screenAudio = ctx.createMediaStreamSource(screen);
+            screenAudio.connect(dest);
+          } catch {}
+          mixedStream = new MediaStream([...screen.getVideoTracks(), ...dest.stream.getAudioTracks()]);
+          return mixedStream;
+        }
+
+        async function startRec(){
+          $('#recStatus').text('Requesting permissions...');
+          const sel = $('#recType').val();
+          const type = sel === 'screen' ? 'screen' : 'audio';
+          const stream = await getStream(type);
+          chunks = [];
+          mediaRecorder = new MediaRecorder(stream, { mimeType: 'video/webm;codecs=vp9,opus' });
+          mediaRecorder.ondataavailable = e => { if (e.data.size > 0) chunks.push(e.data); };
+          mediaRecorder.onstop = onStop;
+          mediaRecorder.start(500);
+          $('#btnStartRec').prop('disabled', true);
+          $('#btnStopRec').prop('disabled', false);
+          $('#recStatus').text('Recording...');
+          startTimer();
+        }
+
+        async function onStop(){
+          stopTimer();
+          $('#recStatus').text('Preparing file...');
+          const blob = new Blob(chunks, { type: 'video/webm' });
+          const file = new File([blob], `recording-${Date.now()}.webm`, { type: 'video/webm' });
+
+          const durSec = Math.round((Date.now() - startTime)/1000);
+          const form = new FormData();
+          form.append('file', file);
+          form.append('type', $('#recType').val() === 'screen' ? 2 : 1); // RecordingType enum
+          form.append('interviewId', ''); // set when scheduling is ready
+          form.append('durationSeconds', durSec);
+
+          try {
+          const res = await fetch(`${window.API_BASE}/api/recordings`, {
+          method: 'POST',
+          body: form,
+          credentials: 'include'
+          });
+            if (!res.ok) throw new Error(`${res.status}`);
+            const data = await res.json();
+            $('#recStatus').text(`Uploaded ✓ (id: ${data.id})`);
+          } catch (e) {
+            $('#recStatus').text('Upload failed');
+            alert('Upload failed. Ensure you are logged in and API allows the size.');
+          } finally {
+            $('#btnStartRec').prop('disabled', false);
+            $('#btnStopRec').prop('disabled', true);
+          }
+        }
+
+        function stopRec(){
+          $('#recStatus').text('Stopping...');
+          mediaRecorder && mediaRecorder.stop();
+          // stop tracks
+          const streams = [mixedStream, mediaRecorder && mediaRecorder.stream].filter(Boolean);
+          streams.forEach(s => s.getTracks().forEach(t => t.stop()));
+        }
+
+        $('#btnStartRec').on('click', startRec);
+        $('#btnStopRec').on('click', stopRec);
+    </script>
+    <!-- Monaco Editor via AMD loader -->
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.49.0/min/vs/loader.js"></script>
+    <script>
+        let editor;
+
+        // Make sure the container is focusable & accepts input
+        const editorEl = document.getElementById('editor');
+        editorEl.setAttribute('tabindex', '0');
+        editorEl.style.position = 'relative';
+
+        // AMD loader config
+        require.config({ paths: { 'vs': 'https://cdn.jsdelivr.net/npm/monaco-editor@0.49.0/min/vs' }});
+
+        require(['vs/editor/editor.main'], function () {
+          editor = monaco.editor.create(editorEl, {
+            value: '// Paste or write code here\n',
+            language: 'csharp',
+            automaticLayout: true,
+            minimap: { enabled: false },
+            theme: 'vs',
+            readOnly: false
+          });
+
+          // Give it focus
+          editor.focus();
+        });
+
+        // Language switcher (unchanged)
+        document.getElementById('langSelect').addEventListener('change', function(){
+          if (window.monaco && editor) {
+            monaco.editor.setModelLanguage(editor.getModel(), this.value);
+            editor.focus();
+          }
+        });
+
+        // Safety: ensure nothing blocks clicks
+        const style = document.createElement('style');
+        style.textContent = `
+          #editor, #editor * { pointer-events: auto !important; }
+          .monaco-editor { user-select: text !important; }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+}

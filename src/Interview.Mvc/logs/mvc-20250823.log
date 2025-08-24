@@ -1,0 +1,1530 @@
+2025-08-23 08:53:37.177 +05:30 [INF] HTTP GET / responded 200 in 341.7812 ms
+2025-08-23 08:53:37.193 +05:30 [INF] HTTP GET /css/site.css responded 304 in 4.1402 ms
+2025-08-23 08:54:02.486 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 08:54:02.501 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 08:54:03.481 +05:30 [INF] Received HTTP response headers after 966.0202ms - 200
+2025-08-23 08:54:03.557 +05:30 [INF] End processing HTTP request after 1090.936ms - 200
+2025-08-23 08:54:03.735 +05:30 [INF] HTTP GET /Questions responded 200 in 1415.3483 ms
+2025-08-23 08:54:05.582 +05:30 [INF] HTTP GET /Questions/Create responded 405 in 4.6225 ms
+2025-08-23 08:54:05.622 +05:30 [INF] HTTP GET /Error/Status responded 405 in 31.0600 ms
+2025-08-23 09:27:26.183 +05:30 [INF] HTTP GET / responded 200 in 257.4433 ms
+2025-08-23 09:27:26.189 +05:30 [INF] HTTP GET /css/site.css responded 304 in 6.2971 ms
+2025-08-23 09:27:57.106 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:27:57.117 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:27:57.526 +05:30 [INF] Received HTTP response headers after 402.247ms - 200
+2025-08-23 09:27:57.530 +05:30 [INF] End processing HTTP request after 430.5207ms - 200
+2025-08-23 09:27:57.638 +05:30 [INF] HTTP GET /Questions responded 200 in 613.2556 ms
+2025-08-23 09:28:15.795 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:28:15.797 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:28:15.889 +05:30 [INF] Received HTTP response headers after 89.6906ms - 200
+2025-08-23 09:28:15.891 +05:30 [INF] End processing HTTP request after 98.9918ms - 200
+2025-08-23 09:28:15.901 +05:30 [INF] HTTP GET /Questions responded 200 in 117.7697 ms
+2025-08-23 09:28:18.587 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:28:18.589 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 09:28:18.609 +05:30 [INF] Received HTTP response headers after 19.2419ms - 200
+2025-08-23 09:28:18.612 +05:30 [INF] End processing HTTP request after 25.1676ms - 200
+2025-08-23 09:28:18.618 +05:30 [INF] HTTP GET /Questions responded 200 in 32.3895 ms
+2025-08-23 10:01:33.627 +05:30 [INF] HTTP GET / responded 200 in 324.5953 ms
+2025-08-23 10:01:33.906 +05:30 [INF] HTTP GET /css/site.css responded 304 in 8.1768 ms
+2025-08-23 10:01:56.375 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:01:56.397 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:02:13.671 +05:30 [INF] Received HTTP response headers after 17269.2385ms - 500
+2025-08-23 10:02:13.676 +05:30 [INF] End processing HTTP request after 17322.3131ms - 500
+2025-08-23 10:02:13.744 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 17461.5314 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:02:13.782 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:11:55.845 +05:30 [INF] HTTP GET / responded 200 in 321.9017 ms
+2025-08-23 10:11:55.854 +05:30 [INF] HTTP GET /css/site.css responded 304 in 7.2867 ms
+2025-08-23 10:11:59.980 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:11:59.994 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:12:01.544 +05:30 [INF] Received HTTP response headers after 1536.7434ms - 500
+2025-08-23 10:12:01.575 +05:30 [INF] End processing HTTP request after 1610.3541ms - 500
+2025-08-23 10:12:01.810 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 2126.0470 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:12:01.927 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:27:27.592 +05:30 [INF] HTTP GET / responded 200 in 470.5478 ms
+2025-08-23 10:27:27.700 +05:30 [INF] HTTP GET /css/site.css responded 304 in 3.1596 ms
+2025-08-23 10:27:37.393 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:27:37.399 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:27:37.689 +05:30 [INF] Received HTTP response headers after 283.2315ms - 200
+2025-08-23 10:27:37.693 +05:30 [INF] End processing HTTP request after 308.3352ms - 200
+2025-08-23 10:27:37.764 +05:30 [INF] HTTP GET /AdminAi responded 200 in 434.4137 ms
+2025-08-23 10:27:53.967 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders/7ed01b13-e58d-41be-b526-a992a9c234bc
+2025-08-23 10:27:53.972 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders/7ed01b13-e58d-41be-b526-a992a9c234bc
+2025-08-23 10:27:54.176 +05:30 [INF] Received HTTP response headers after 202.019ms - 200
+2025-08-23 10:27:54.183 +05:30 [INF] End processing HTTP request after 227.9533ms - 200
+2025-08-23 10:27:54.201 +05:30 [ERR] HTTP GET /AdminAi/Edit/7ed01b13-e58d-41be-b526-a992a9c234bc responded 500 in 294.3827 ms
+System.InvalidOperationException: The model item passed into the ViewDataDictionary is of type 'Interview.Mvc.Models.Ai.UpdateAiProviderVm', but this ViewDataDictionary instance requires a model item of type 'Interview.Mvc.Models.Ai.CreateAiProviderVm'.
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary.EnsureCompatible(Object value)
+   at lambda_method61(Closure, ViewDataDictionary)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:27:54.248 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The model item passed into the ViewDataDictionary is of type 'Interview.Mvc.Models.Ai.UpdateAiProviderVm', but this ViewDataDictionary instance requires a model item of type 'Interview.Mvc.Models.Ai.CreateAiProviderVm'.
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary.EnsureCompatible(Object value)
+   at lambda_method61(Closure, ViewDataDictionary)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:28:10.826 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:28:10.829 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:28:10.854 +05:30 [INF] Received HTTP response headers after 23.2655ms - 200
+2025-08-23 10:28:10.859 +05:30 [INF] End processing HTTP request after 33.5507ms - 200
+2025-08-23 10:28:10.867 +05:30 [INF] HTTP GET /AdminAi responded 200 in 43.0629 ms
+2025-08-23 10:28:13.164 +05:30 [INF] HTTP GET /AdminAi/Create responded 200 in 151.5381 ms
+2025-08-23 10:28:27.578 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:28:27.581 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:28:27.593 +05:30 [INF] Received HTTP response headers after 10.8092ms - 200
+2025-08-23 10:28:27.595 +05:30 [INF] End processing HTTP request after 17.2426ms - 200
+2025-08-23 10:28:27.603 +05:30 [INF] HTTP GET /AdminAi responded 200 in 24.8132 ms
+2025-08-23 10:50:42.599 +05:30 [INF] HTTP GET /css/site.css responded 304 in 7.5876 ms
+2025-08-23 10:50:42.591 +05:30 [INF] HTTP GET / responded 200 in 680.7620 ms
+2025-08-23 10:50:45.403 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 66.3742 ms
+2025-08-23 10:50:54.253 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:50:54.290 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:50:57.177 +05:30 [INF] Received HTTP response headers after 2851.4097ms - 401
+2025-08-23 10:50:57.544 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 3581.5027 ms
+2025-08-23 10:50:57.637 +05:30 [INF] HTTP GET /Error/Status responded 200 in 68.8073 ms
+2025-08-23 10:51:28.098 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 48.9394 ms
+2025-08-23 10:52:11.960 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 10:52:11.962 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 10:52:12.308 +05:30 [INF] Received HTTP response headers after 342.144ms - 200
+2025-08-23 10:52:12.314 +05:30 [INF] End processing HTTP request after 353.5574ms - 200
+2025-08-23 10:52:12.334 +05:30 [INF] HTTP POST /Auth/Login responded 302 in 391.1954 ms
+2025-08-23 10:52:12.369 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:52:12.371 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:52:12.434 +05:30 [INF] Received HTTP response headers after 61.3323ms - 403
+2025-08-23 10:52:12.436 +05:30 [INF] End processing HTTP request after 67.6515ms - 403
+2025-08-23 10:52:12.489 +05:30 [ERR] HTTP GET /Questions responded 500 in 143.9649 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\QuestionsApiClient.cs:line 21
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\QuestionsController.cs:line 14
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:52:12.520 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\QuestionsApiClient.cs:line 21
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\QuestionsController.cs:line 14
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:52:22.338 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 20.6618 ms
+2025-08-23 10:52:24.730 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:52:24.732 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:52:24.750 +05:30 [INF] Received HTTP response headers after 14.8964ms - 403
+2025-08-23 10:52:24.753 +05:30 [INF] End processing HTTP request after 23.7054ms - 403
+2025-08-23 10:52:24.867 +05:30 [ERR] HTTP GET /Questions responded 500 in 138.2251 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\QuestionsApiClient.cs:line 21
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\QuestionsController.cs:line 14
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:52:24.879 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\QuestionsApiClient.cs:line 21
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\QuestionsController.cs:line 14
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:52:26.292 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 7.5804 ms
+2025-08-23 10:52:27.502 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 15.2258 ms
+2025-08-23 10:52:29.808 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:52:29.813 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:52:30.462 +05:30 [INF] Received HTTP response headers after 646.3207ms - 500
+2025-08-23 10:52:30.467 +05:30 [INF] End processing HTTP request after 658.71ms - 500
+2025-08-23 10:52:30.588 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 781.2215 ms
+2025-08-23 10:52:30.630 +05:30 [INF] HTTP GET /Error/Status responded 200 in 26.6739 ms
+2025-08-23 10:52:33.357 +05:30 [INF] HTTP GET / responded 200 in 72.7194 ms
+2025-08-23 10:52:35.242 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 4.8337 ms
+2025-08-23 10:53:14.406 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:53:35.451 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:54:17.095 +05:30 [INF] Received HTTP response headers after 41636.1ms - 500
+2025-08-23 10:54:17.107 +05:30 [INF] End processing HTTP request after 62701.3193ms - 500
+2025-08-23 10:54:17.153 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 76697.2550 ms
+2025-08-23 10:54:17.170 +05:30 [INF] HTTP GET /Error/Status responded 200 in 2.8166 ms
+2025-08-23 10:54:28.970 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:54:28.972 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:54:28.995 +05:30 [INF] Received HTTP response headers after 22.2187ms - 403
+2025-08-23 10:54:28.996 +05:30 [INF] End processing HTTP request after 26.1123ms - 403
+2025-08-23 10:54:29.080 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 123.3140 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:54:29.087 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:57:04.065 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:04.075 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:04.144 +05:30 [INF] Received HTTP response headers after 65.2686ms - 403
+2025-08-23 10:57:04.146 +05:30 [INF] End processing HTTP request after 80.744ms - 403
+2025-08-23 10:57:04.200 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 142.4364 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:57:04.216 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:57:08.040 +05:30 [INF] HTTP GET /Error/Status responded 200 in 12.2737 ms
+2025-08-23 10:57:10.034 +05:30 [INF] HTTP GET / responded 200 in 9.4040 ms
+2025-08-23 10:57:12.111 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 16.1502 ms
+2025-08-23 10:57:17.832 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:57:17.835 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 10:57:19.134 +05:30 [INF] Received HTTP response headers after 1297.0382ms - 500
+2025-08-23 10:57:19.139 +05:30 [INF] End processing HTTP request after 1307.7955ms - 500
+2025-08-23 10:57:19.191 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 5727.7083 ms
+2025-08-23 10:57:19.201 +05:30 [INF] HTTP GET /Error/Status responded 200 in 2.6376 ms
+2025-08-23 10:57:34.992 +05:30 [INF] HTTP GET / responded 200 in 5.8470 ms
+2025-08-23 10:57:37.204 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:37.217 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:37.267 +05:30 [INF] Received HTTP response headers after 48.6706ms - 403
+2025-08-23 10:57:37.270 +05:30 [INF] End processing HTTP request after 66.5729ms - 403
+2025-08-23 10:57:37.414 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 211.5982 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:57:37.437 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:57:54.261 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:54.265 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:54.272 +05:30 [INF] Received HTTP response headers after 4.677ms - 403
+2025-08-23 10:57:54.274 +05:30 [INF] End processing HTTP request after 13.0314ms - 403
+2025-08-23 10:57:54.331 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 70.1980 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:57:54.349 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:57:56.646 +05:30 [INF] HTTP GET / responded 200 in 6.1394 ms
+2025-08-23 10:57:58.274 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:58.281 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:57:58.304 +05:30 [INF] Received HTTP response headers after 16.0622ms - 403
+2025-08-23 10:57:58.305 +05:30 [INF] End processing HTTP request after 31.0717ms - 403
+2025-08-23 10:57:58.401 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 126.8485 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:57:58.410 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:58:10.933 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:58:10.935 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:58:10.939 +05:30 [INF] Received HTTP response headers after 3.5634ms - 403
+2025-08-23 10:58:10.940 +05:30 [INF] End processing HTTP request after 6.752ms - 403
+2025-08-23 10:58:10.997 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 63.9336 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:58:11.004 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:58:29.293 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:58:29.300 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:58:29.306 +05:30 [INF] Received HTTP response headers after 4.5548ms - 403
+2025-08-23 10:58:29.306 +05:30 [INF] End processing HTTP request after 13.7342ms - 403
+2025-08-23 10:58:29.385 +05:30 [ERR] HTTP GET /AdminAi/index responded 500 in 92.1006 ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 10:58:29.390 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 10:59:35.056 +05:30 [INF] HTTP GET / responded 200 in 2.6639 ms
+2025-08-23 10:59:37.607 +05:30 [INF] HTTP POST /Auth/Logout responded 302 in 3.7454 ms
+2025-08-23 10:59:37.620 +05:30 [INF] HTTP GET / responded 200 in 2.8771 ms
+2025-08-23 10:59:39.804 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 9.5307 ms
+2025-08-23 10:59:52.583 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 10:59:52.584 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 10:59:52.724 +05:30 [INF] Received HTTP response headers after 139.0718ms - 200
+2025-08-23 10:59:52.725 +05:30 [INF] End processing HTTP request after 142.3443ms - 200
+2025-08-23 10:59:52.727 +05:30 [INF] HTTP POST /Auth/Login responded 302 in 152.3924 ms
+2025-08-23 10:59:52.741 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:59:52.743 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 10:59:52.901 +05:30 [INF] Received HTTP response headers after 155.4801ms - 200
+2025-08-23 10:59:52.903 +05:30 [INF] End processing HTTP request after 161.4233ms - 200
+2025-08-23 10:59:52.944 +05:30 [INF] HTTP GET /Questions responded 200 in 205.9041 ms
+2025-08-23 10:59:57.336 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:59:57.337 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 10:59:57.382 +05:30 [INF] Received HTTP response headers after 43.3726ms - 200
+2025-08-23 10:59:57.384 +05:30 [INF] End processing HTTP request after 47.864ms - 200
+2025-08-23 10:59:57.411 +05:30 [INF] HTTP GET /AdminAi responded 200 in 75.4038 ms
+2025-08-23 11:00:43.225 +05:30 [INF] HTTP GET /AdminAi/Create responded 200 in 3004.7821 ms
+2025-08-23 11:08:53.128 +05:30 [INF] HTTP GET / responded 200 in 241.8465 ms
+2025-08-23 11:08:53.134 +05:30 [INF] HTTP GET /css/site.css responded 304 in 3.7621 ms
+2025-08-23 11:08:58.188 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 11:08:58.275 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 11:08:58.659 +05:30 [INF] Received HTTP response headers after 377.8951ms - 200
+2025-08-23 11:08:58.665 +05:30 [INF] End processing HTTP request after 485.8172ms - 200
+2025-08-23 11:08:58.733 +05:30 [INF] HTTP GET /AdminAi responded 200 in 1045.0234 ms
+2025-08-23 11:09:07.743 +05:30 [INF] HTTP GET /AdminAi/Create responded 200 in 6094.8183 ms
+2025-08-23 11:09:47.700 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/aiproviders
+2025-08-23 11:09:47.702 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/aiproviders
+2025-08-23 11:09:47.907 +05:30 [INF] Received HTTP response headers after 204.0428ms - 201
+2025-08-23 11:09:47.908 +05:30 [INF] End processing HTTP request after 208.5114ms - 201
+2025-08-23 11:09:47.914 +05:30 [INF] HTTP POST /AdminAi/Create responded 302 in 2495.6500 ms
+2025-08-23 11:09:47.921 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 11:09:47.922 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 11:09:47.930 +05:30 [INF] Received HTTP response headers after 7.9347ms - 200
+2025-08-23 11:09:47.931 +05:30 [INF] End processing HTTP request after 10.6881ms - 200
+2025-08-23 11:09:47.936 +05:30 [INF] HTTP GET /AdminAi responded 200 in 15.4379 ms
+2025-08-23 11:09:56.420 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 54.5349 ms
+2025-08-23 11:10:00.943 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:10:00.945 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:10:02.674 +05:30 [INF] Received HTTP response headers after 1727.5162ms - 500
+2025-08-23 11:10:02.675 +05:30 [INF] End processing HTTP request after 1732.3804ms - 500
+2025-08-23 11:10:02.721 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 4256.4361 ms
+2025-08-23 11:10:02.742 +05:30 [INF] HTTP GET /Error/Status responded 200 in 15.6655 ms
+2025-08-23 11:10:06.752 +05:30 [INF] HTTP GET / responded 200 in 2.9805 ms
+2025-08-23 11:10:09.530 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 7.5128 ms
+2025-08-23 11:10:14.482 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:10:14.483 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:10:40.221 +05:30 [INF] Received HTTP response headers after 25736.5631ms - 500
+2025-08-23 11:10:40.228 +05:30 [INF] End processing HTTP request after 25746.7302ms - 500
+2025-08-23 11:10:40.270 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 29197.5597 ms
+2025-08-23 11:10:40.281 +05:30 [INF] HTTP GET /Error/Status responded 200 in 4.1901 ms
+2025-08-23 11:14:17.881 +05:30 [INF] HTTP GET / responded 200 in 260.2082 ms
+2025-08-23 11:14:21.806 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 141.5359 ms
+2025-08-23 11:14:26.224 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:14:26.230 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:15:54.918 +05:30 [INF] Received HTTP response headers after 88677.9762ms - 500
+2025-08-23 11:15:54.959 +05:30 [INF] End processing HTTP request after 88742.8009ms - 500
+2025-08-23 11:15:55.034 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 91752.4490 ms
+2025-08-23 11:15:55.097 +05:30 [INF] HTTP GET /Error/Status responded 200 in 18.5642 ms
+2025-08-23 11:18:40.569 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 4.4493 ms
+2025-08-23 11:19:07.274 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:19:07.276 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:19:08.289 +05:30 [INF] Received HTTP response headers after 1011.8815ms - 200
+2025-08-23 11:19:08.291 +05:30 [INF] End processing HTTP request after 1016.4549ms - 200
+2025-08-23 11:19:08.307 +05:30 [INF] HTTP POST /Interview/Generate responded 200 in 3100.4995 ms
+2025-08-23 11:19:08.311 +05:30 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-08-23 11:19:08.315 +05:30 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-08-23 11:48:04.805 +05:30 [INF] HTTP GET / responded 200 in 260.4925 ms
+2025-08-23 11:48:04.814 +05:30 [INF] HTTP GET /css/site.css responded 304 in 6.7071 ms
+2025-08-23 11:48:25.016 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 59.9199 ms
+2025-08-23 11:48:41.768 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:48:41.774 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:48:47.656 +05:30 [INF] Received HTTP response headers after 5875.7202ms - 500
+2025-08-23 11:48:47.665 +05:30 [INF] End processing HTTP request after 5905.7849ms - 500
+2025-08-23 11:48:47.737 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 6047.7663 ms
+2025-08-23 11:48:47.758 +05:30 [INF] HTTP GET /Error/Status responded 200 in 10.9256 ms
+2025-08-23 11:49:05.905 +05:30 [INF] HTTP GET / responded 200 in 5.1967 ms
+2025-08-23 11:49:07.887 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 5.6714 ms
+2025-08-23 11:49:26.642 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:49:26.643 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:50:57.668 +05:30 [INF] Received HTTP response headers after 91020.959ms - 500
+2025-08-23 11:50:57.672 +05:30 [INF] End processing HTTP request after 91030.8046ms - 500
+2025-08-23 11:50:57.729 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 91089.4120 ms
+2025-08-23 11:50:57.746 +05:30 [INF] HTTP GET /Error/Status responded 200 in 3.2445 ms
+2025-08-23 11:51:08.909 +05:30 [INF] HTTP GET /Error/Status responded 200 in 4.4956 ms
+2025-08-23 11:51:11.389 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 11.1616 ms
+2025-08-23 11:51:23.224 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 11:51:23.227 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:15:31.382 +05:30 [INF] HTTP GET /css/site.css responded 304 in 3.8014 ms
+2025-08-23 12:15:31.382 +05:30 [INF] HTTP GET / responded 200 in 242.9397 ms
+2025-08-23 12:15:34.346 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 124.5361 ms
+2025-08-23 12:16:13.488 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:16:13.500 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:16:21.884 +05:30 [INF] Received HTTP response headers after 8380.4215ms - 500
+2025-08-23 12:16:21.888 +05:30 [INF] End processing HTTP request after 8415.4163ms - 500
+2025-08-23 12:16:21.971 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 8567.3123 ms
+2025-08-23 12:16:22.001 +05:30 [INF] HTTP GET /Error/Status responded 200 in 18.5816 ms
+2025-08-23 12:16:25.373 +05:30 [INF] HTTP GET / responded 200 in 4.0488 ms
+2025-08-23 12:16:27.485 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 13.4669 ms
+2025-08-23 12:16:47.851 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:16:47.853 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:18:00.498 +05:30 [INF] Received HTTP response headers after 72642.9842ms - 500
+2025-08-23 12:18:00.498 +05:30 [INF] End processing HTTP request after 72647.9325ms - 500
+2025-08-23 12:18:00.543 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 72695.9301 ms
+2025-08-23 12:18:00.557 +05:30 [INF] HTTP GET /Error/Status responded 200 in 3.2380 ms
+2025-08-23 12:18:10.320 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:18:10.323 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:18:10.469 +05:30 [INF] Received HTTP response headers after 145.2779ms - 200
+2025-08-23 12:18:10.471 +05:30 [INF] End processing HTTP request after 150.9351ms - 200
+2025-08-23 12:18:10.521 +05:30 [INF] HTTP GET /AdminAi responded 200 in 222.8262 ms
+2025-08-23 12:18:17.969 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:18:17.970 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:18:17.999 +05:30 [INF] Received HTTP response headers after 28.2374ms - 200
+2025-08-23 12:18:18.001 +05:30 [INF] End processing HTTP request after 32.0966ms - 200
+2025-08-23 12:18:18.008 +05:30 [ERR] HTTP GET /AdminAi/Edit/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 500 in 50.3877 ms
+System.InvalidOperationException: The model item passed into the ViewDataDictionary is of type 'Interview.Mvc.Models.Ai.UpdateAiProviderVm', but this ViewDataDictionary instance requires a model item of type 'Interview.Mvc.Models.Ai.CreateAiProviderVm'.
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary.EnsureCompatible(Object value)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary..ctor(ViewDataDictionary source, Object model, Type declaredModelType)
+   at lambda_method105(Closure, ViewDataDictionary)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 12:18:18.036 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: The model item passed into the ViewDataDictionary is of type 'Interview.Mvc.Models.Ai.UpdateAiProviderVm', but this ViewDataDictionary instance requires a model item of type 'Interview.Mvc.Models.Ai.CreateAiProviderVm'.
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary.EnsureCompatible(Object value)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewDataDictionary..ctor(ViewDataDictionary source, Object model, Type declaredModelType)
+   at lambda_method105(Closure, ViewDataDictionary)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 12:19:56.773 +05:30 [INF] HTTP GET / responded 200 in 249.6955 ms
+2025-08-23 12:19:59.731 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 88.2548 ms
+2025-08-23 12:20:04.934 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 12:20:04.942 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 12:20:05.411 +05:30 [INF] Received HTTP response headers after 462.614ms - 200
+2025-08-23 12:20:05.417 +05:30 [INF] End processing HTTP request after 489.9838ms - 200
+2025-08-23 12:20:05.489 +05:30 [INF] HTTP GET /Questions responded 200 in 641.2668 ms
+2025-08-23 12:20:10.119 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:20:10.122 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:20:10.247 +05:30 [INF] Received HTTP response headers after 124.371ms - 200
+2025-08-23 12:20:10.249 +05:30 [INF] End processing HTTP request after 129.9434ms - 200
+2025-08-23 12:20:10.281 +05:30 [INF] HTTP GET /AdminAi responded 200 in 171.0694 ms
+2025-08-23 12:20:13.360 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:20:13.363 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:20:13.385 +05:30 [INF] Received HTTP response headers after 20.7001ms - 200
+2025-08-23 12:20:13.386 +05:30 [INF] End processing HTTP request after 26.2455ms - 200
+2025-08-23 12:20:13.432 +05:30 [INF] HTTP GET /AdminAi/Edit/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 200 in 83.1569 ms
+2025-08-23 12:20:59.218 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:20:59.220 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976
+2025-08-23 12:20:59.248 +05:30 [INF] Received HTTP response headers after 26.8539ms - 200
+2025-08-23 12:20:59.249 +05:30 [INF] End processing HTTP request after 30.9691ms - 200
+2025-08-23 12:20:59.294 +05:30 [INF] HTTP GET /AdminAi/Edit/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 200 in 80.2513 ms
+2025-08-23 12:22:59.003 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:22:59.006 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:22:59.051 +05:30 [INF] Received HTTP response headers after 43.8871ms - 200
+2025-08-23 12:22:59.052 +05:30 [INF] End processing HTTP request after 49.0481ms - 200
+2025-08-23 12:22:59.058 +05:30 [INF] HTTP GET /AdminAi responded 200 in 59.7752 ms
+2025-08-23 12:23:00.984 +05:30 [INF] HTTP GET /AdminAi/Create responded 200 in 45.7095 ms
+2025-08-23 12:23:25.502 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/aiproviders
+2025-08-23 12:23:25.504 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/aiproviders
+2025-08-23 12:23:25.744 +05:30 [INF] Received HTTP response headers after 238.3738ms - 201
+2025-08-23 12:23:25.751 +05:30 [INF] End processing HTTP request after 249.4391ms - 201
+2025-08-23 12:23:25.756 +05:30 [INF] HTTP POST /AdminAi/Create responded 302 in 274.2123 ms
+2025-08-23 12:23:25.766 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:23:25.767 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 12:23:25.771 +05:30 [INF] Received HTTP response headers after 4.0496ms - 200
+2025-08-23 12:23:25.772 +05:30 [INF] End processing HTTP request after 6.6884ms - 200
+2025-08-23 12:23:25.777 +05:30 [INF] HTTP GET /AdminAi responded 200 in 15.2303 ms
+2025-08-23 12:23:28.636 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 9.3639 ms
+2025-08-23 12:23:35.428 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:23:35.430 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:35:34.086 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 718676.8778 ms
+2025-08-23 12:35:34.128 +05:30 [INF] HTTP GET /Error/Status responded 200 in 17.7806 ms
+2025-08-23 12:37:09.981 +05:30 [INF] HTTP GET / responded 200 in 300.5215 ms
+2025-08-23 12:37:14.523 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 81.1448 ms
+2025-08-23 12:37:21.324 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:37:21.333 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:37:53.702 +05:30 [INF] Received HTTP response headers after 32359.1992ms - 200
+2025-08-23 12:37:53.712 +05:30 [INF] End processing HTTP request after 32396.5026ms - 200
+2025-08-23 12:37:53.728 +05:30 [INF] HTTP POST /Interview/Generate responded 200 in 32477.7231 ms
+2025-08-23 12:37:53.732 +05:30 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-08-23 12:37:53.733 +05:30 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-08-23 12:38:33.164 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 15.5581 ms
+2025-08-23 12:38:42.495 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:38:42.497 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/ai/generate
+2025-08-23 12:38:42.798 +05:30 [INF] Received HTTP response headers after 300.1212ms - 500
+2025-08-23 12:38:42.799 +05:30 [INF] End processing HTTP request after 305.2858ms - 500
+2025-08-23 12:38:42.878 +05:30 [INF] HTTP POST /Interview/Generate responded 302 in 389.4554 ms
+2025-08-23 12:38:42.899 +05:30 [INF] HTTP GET /Error/Status responded 200 in 15.0594 ms
+2025-08-23 12:38:42.928 +05:30 [INF] HTTP GET /css/site.css responded 304 in 7.5650 ms
+2025-08-23 12:50:26.261 +05:30 [INF] HTTP GET / responded 200 in 310.0689 ms
+2025-08-23 12:50:30.291 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 308.4565 ms
+2025-08-23 12:51:33.153 +05:30 [INF] HTTP POST /api/recordings responded 404 in 2.2759 ms
+2025-08-23 12:51:33.157 +05:30 [INF] HTTP POST /Error/Status responded 405 in 0.1348 ms
+2025-08-23 12:51:45.083 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.4770 ms
+2025-08-23 12:51:45.192 +05:30 [INF] HTTP GET /Error/Status responded 404 in 89.2960 ms
+2025-08-23 12:52:01.219 +05:30 [INF] HTTP POST /api/recordings responded 404 in 0.0537 ms
+2025-08-23 12:52:01.223 +05:30 [INF] HTTP POST /Error/Status responded 405 in 0.0439 ms
+2025-08-23 12:52:46.437 +05:30 [INF] HTTP POST /api/recordings responded 404 in 0.0714 ms
+2025-08-23 12:52:46.445 +05:30 [INF] HTTP POST /Error/Status responded 405 in 0.0235 ms
+2025-08-23 13:00:10.872 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 71.8356 ms
+2025-08-23 13:00:13.374 +05:30 [INF] HTTP GET /favicon.ico responded 304 in 10.6978 ms
+2025-08-23 13:01:44.298 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 13.6747 ms
+2025-08-23 13:01:50.849 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.3135 ms
+2025-08-23 13:01:50.866 +05:30 [INF] HTTP GET /Error/Status responded 404 in 14.0118 ms
+2025-08-23 13:02:34.782 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:02:34.788 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:02:34.866 +05:30 [INF] Received HTTP response headers after 74.2619ms - 401
+2025-08-23 13:02:34.958 +05:30 [INF] HTTP GET /Questions responded 302 in 236.6169 ms
+2025-08-23 13:02:34.975 +05:30 [INF] HTTP GET /Error/Status responded 200 in 6.3191 ms
+2025-08-23 13:02:35.203 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.3590 ms
+2025-08-23 13:02:35.319 +05:30 [INF] HTTP GET /Error/Status responded 404 in 10.2861 ms
+2025-08-23 13:02:36.877 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 19.5291 ms
+2025-08-23 13:02:36.934 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.3987 ms
+2025-08-23 13:02:37.014 +05:30 [INF] HTTP GET /Error/Status responded 404 in 3.0506 ms
+2025-08-23 13:03:11.238 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 13:03:11.239 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 13:03:11.654 +05:30 [INF] Received HTTP response headers after 414.1684ms - 200
+2025-08-23 13:03:11.656 +05:30 [INF] End processing HTTP request after 417.4145ms - 200
+2025-08-23 13:03:11.677 +05:30 [INF] HTTP POST /Auth/Login responded 302 in 468.0711 ms
+2025-08-23 13:03:11.687 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:03:11.690 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:03:11.916 +05:30 [INF] Received HTTP response headers after 225.7217ms - 200
+2025-08-23 13:03:11.918 +05:30 [INF] End processing HTTP request after 230.908ms - 200
+2025-08-23 13:03:11.960 +05:30 [INF] HTTP GET /Questions responded 200 in 274.5665 ms
+2025-08-23 13:03:12.052 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.1716 ms
+2025-08-23 13:03:12.075 +05:30 [INF] HTTP GET /Error/Status responded 404 in 2.6723 ms
+2025-08-23 13:03:14.378 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 5.7215 ms
+2025-08-23 13:03:14.439 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.1652 ms
+2025-08-23 13:03:14.475 +05:30 [INF] HTTP GET /Error/Status responded 404 in 4.9184 ms
+2025-08-23 13:07:16.339 +05:30 [INF] HTTP GET / responded 200 in 349.9749 ms
+2025-08-23 13:07:16.352 +05:30 [INF] HTTP GET /css/site.css responded 304 in 7.4548 ms
+2025-08-23 13:07:27.462 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 110.8434 ms
+2025-08-23 13:07:35.131 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.7302 ms
+2025-08-23 13:07:35.169 +05:30 [INF] HTTP GET /Error/Status responded 404 in 32.0120 ms
+2025-08-23 13:14:28.356 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 47.9072 ms
+2025-08-23 13:14:28.627 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.8385 ms
+2025-08-23 13:14:28.638 +05:30 [INF] HTTP GET /Error/Status responded 404 in 7.7024 ms
+2025-08-23 13:15:48.469 +05:30 [INF] HTTP GET / responded 200 in 234.3117 ms
+2025-08-23 13:15:50.649 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 222.5311 ms
+2025-08-23 13:15:52.200 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:15:52.212 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 13:15:55.334 +05:30 [INF] Received HTTP response headers after 3116.5382ms - 200
+2025-08-23 13:15:55.341 +05:30 [INF] End processing HTTP request after 3149.4984ms - 200
+2025-08-23 13:15:55.437 +05:30 [INF] HTTP GET /Questions responded 200 in 3330.8269 ms
+2025-08-23 13:15:57.443 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 9.9757 ms
+2025-08-23 13:59:49.896 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 2.3400 ms
+2025-08-23 13:59:49.903 +05:30 [INF] HTTP GET /css/site.css responded 304 in 8.5510 ms
+2025-08-23 13:59:49.929 +05:30 [INF] HTTP GET /Error/Status responded 404 in 22.2842 ms
+2025-08-23 14:04:21.533 +05:30 [INF] HTTP GET / responded 200 in 321.0449 ms
+2025-08-23 14:04:28.318 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 297.9878 ms
+2025-08-23 14:04:39.981 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 14:04:39.994 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 14:04:40.869 +05:30 [INF] Received HTTP response headers after 864.1383ms - 200
+2025-08-23 14:04:40.882 +05:30 [INF] End processing HTTP request after 919.8561ms - 200
+2025-08-23 14:04:41.026 +05:30 [INF] HTTP GET /Questions responded 200 in 1190.2528 ms
+2025-08-23 14:04:42.594 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 15.1352 ms
+2025-08-23 14:06:55.367 +05:30 [INF] HTTP GET / responded 200 in 245.9018 ms
+2025-08-23 14:07:34.600 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 122.0599 ms
+2025-08-23 14:08:09.785 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 3.2974 ms
+2025-08-23 14:08:09.845 +05:30 [INF] HTTP GET /Error/Status responded 404 in 50.9003 ms
+2025-08-23 14:28:15.030 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 39.4841 ms
+2025-08-23 14:30:46.398 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 19.2839 ms
+2025-08-23 17:58:39.852 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 8.3339 ms
+2025-08-23 17:58:39.986 +05:30 [INF] HTTP GET /css/site.css responded 304 in 22.3723 ms
+2025-08-23 17:58:41.521 +05:30 [INF] HTTP GET /favicon.ico responded 304 in 0.3322 ms
+2025-08-23 18:16:56.570 +05:30 [INF] HTTP GET / responded 200 in 357.5985 ms
+2025-08-23 18:17:05.558 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:17:05.568 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:17:05.618 +05:30 [INF] Received HTTP response headers after 46.462ms - 401
+2025-08-23 18:17:05.731 +05:30 [INF] HTTP GET /Questions responded 302 in 331.8630 ms
+2025-08-23 18:17:05.758 +05:30 [INF] HTTP GET /Error/Status responded 200 in 17.8409 ms
+2025-08-23 18:17:07.164 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 122.2191 ms
+2025-08-23 18:17:09.275 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:17:09.283 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:17:09.302 +05:30 [INF] Received HTTP response headers after 16.7576ms - 401
+2025-08-23 18:17:09.397 +05:30 [INF] HTTP GET /Questions responded 302 in 128.7616 ms
+2025-08-23 18:17:09.407 +05:30 [INF] HTTP GET /Error/Status responded 200 in 2.4420 ms
+2025-08-23 18:25:01.280 +05:30 [INF] HTTP GET /Error/Status responded 200 in 31.3188 ms
+2025-08-23 18:25:07.213 +05:30 [INF] HTTP GET / responded 200 in 12.7293 ms
+2025-08-23 18:25:08.500 +05:30 [ERR] HTTP GET /Interviews responded 500 in 3.7263 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:25:08.531 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:25:21.812 +05:30 [INF] HTTP GET / responded 200 in 2.0095 ms
+2025-08-23 18:25:23.441 +05:30 [ERR] HTTP GET /Interviews responded 500 in 0.1548 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:25:23.445 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:25:24.843 +05:30 [INF] HTTP GET / responded 200 in 3.8043 ms
+2025-08-23 18:25:26.000 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 11.7533 ms
+2025-08-23 18:26:03.966 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 3.9225 ms
+2025-08-23 18:26:06.853 +05:30 [ERR] HTTP GET /Interviews responded 500 in 0.2033 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:26:06.861 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:39:21.583 +05:30 [INF] HTTP GET / responded 200 in 296.6117 ms
+2025-08-23 18:39:39.546 +05:30 [ERR] HTTP GET /Interviews responded 500 in 5.2274 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:39:39.572 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:39:57.174 +05:30 [INF] HTTP GET / responded 200 in 32.0473 ms
+2025-08-23 18:39:58.766 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 5.8835 ms
+2025-08-23 18:39:58.799 +05:30 [INF] HTTP GET /Error/Status responded 405 in 28.6439 ms
+2025-08-23 18:40:01.914 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 3.2350 ms
+2025-08-23 18:40:01.923 +05:30 [INF] HTTP GET /Error/Status responded 405 in 3.5658 ms
+2025-08-23 18:40:02.822 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0492 ms
+2025-08-23 18:40:02.833 +05:30 [INF] HTTP GET /Error/Status responded 405 in 8.2049 ms
+2025-08-23 18:40:03.421 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0596 ms
+2025-08-23 18:40:03.437 +05:30 [INF] HTTP GET /Error/Status responded 405 in 10.8970 ms
+2025-08-23 18:40:04.859 +05:30 [INF] HTTP GET / responded 200 in 4.2250 ms
+2025-08-23 18:40:07.851 +05:30 [INF] HTTP POST /Auth/Logout responded 302 in 23.2637 ms
+2025-08-23 18:40:07.860 +05:30 [INF] HTTP GET / responded 200 in 3.4155 ms
+2025-08-23 18:40:10.197 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0769 ms
+2025-08-23 18:40:10.205 +05:30 [INF] HTTP GET /Error/Status responded 405 in 5.7269 ms
+2025-08-23 18:40:13.308 +05:30 [ERR] HTTP GET /Interviews responded 500 in 0.1868 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:40:13.318 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:40:14.630 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0445 ms
+2025-08-23 18:40:14.641 +05:30 [INF] HTTP GET /Error/Status responded 405 in 3.6843 ms
+2025-08-23 18:40:15.614 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:15.622 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:15.698 +05:30 [INF] Received HTTP response headers after 72.2802ms - 401
+2025-08-23 18:40:15.815 +05:30 [INF] HTTP GET /Questions responded 302 in 417.6245 ms
+2025-08-23 18:40:15.826 +05:30 [INF] HTTP GET /Error/Status responded 200 in 4.7038 ms
+2025-08-23 18:40:17.517 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0443 ms
+2025-08-23 18:40:17.543 +05:30 [INF] HTTP GET /Error/Status responded 405 in 22.1139 ms
+2025-08-23 18:40:20.495 +05:30 [INF] HTTP GET / responded 200 in 3.3976 ms
+2025-08-23 18:40:22.962 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:22.965 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:22.975 +05:30 [INF] Received HTTP response headers after 9.0848ms - 401
+2025-08-23 18:40:23.049 +05:30 [INF] HTTP GET /Questions responded 302 in 91.1851 ms
+2025-08-23 18:40:23.057 +05:30 [INF] HTTP GET /Error/Status responded 200 in 2.2797 ms
+2025-08-23 18:40:25.511 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0392 ms
+2025-08-23 18:40:25.524 +05:30 [INF] HTTP GET /Error/Status responded 405 in 3.8923 ms
+2025-08-23 18:40:40.960 +05:30 [INF] HTTP GET / responded 200 in 3.1063 ms
+2025-08-23 18:40:43.305 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0489 ms
+2025-08-23 18:40:43.311 +05:30 [INF] HTTP GET /Error/Status responded 405 in 2.9601 ms
+2025-08-23 18:40:45.020 +05:30 [INF] HTTP GET / responded 200 in 11.0970 ms
+2025-08-23 18:40:47.095 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:47.096 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:40:47.107 +05:30 [INF] Received HTTP response headers after 7.6239ms - 401
+2025-08-23 18:40:47.191 +05:30 [INF] HTTP GET /Questions responded 302 in 97.0284 ms
+2025-08-23 18:40:47.202 +05:30 [INF] HTTP GET /Error/Status responded 200 in 5.6338 ms
+2025-08-23 18:40:48.669 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0306 ms
+2025-08-23 18:40:48.674 +05:30 [INF] HTTP GET /Error/Status responded 405 in 3.9879 ms
+2025-08-23 18:41:44.138 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0437 ms
+2025-08-23 18:41:44.142 +05:30 [INF] HTTP GET /Error/Status responded 405 in 2.3623 ms
+2025-08-23 18:41:45.872 +05:30 [INF] HTTP GET / responded 200 in 8.4107 ms
+2025-08-23 18:41:47.899 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0402 ms
+2025-08-23 18:41:47.904 +05:30 [INF] HTTP GET /Error/Status responded 405 in 1.7350 ms
+2025-08-23 18:42:06.771 +05:30 [INF] HTTP GET / responded 200 in 10.5543 ms
+2025-08-23 18:42:08.326 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 0.0348 ms
+2025-08-23 18:42:08.330 +05:30 [INF] HTTP GET /Error/Status responded 405 in 2.1240 ms
+2025-08-23 18:42:11.536 +05:30 [INF] HTTP GET / responded 200 in 6.0762 ms
+2025-08-23 18:42:13.646 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 98.7651 ms
+2025-08-23 18:42:23.294 +05:30 [ERR] HTTP GET /Interviews responded 500 in 0.4587 ms
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 18:42:23.303 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Endpoint Interview.Mvc.Controllers.InterviewsController.Index (Interview.Mvc) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.ThrowMissingAuthMiddlewareException(Endpoint endpoint)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:42:26.265 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 8.1162 ms
+2025-08-23 18:52:04.887 +05:30 [WRN] No XML encryptor configured. Key {a18cef5b-39dd-4dc8-9744-a8043943565f} may be persisted to storage in unencrypted form.
+2025-08-23 18:52:06.715 +05:30 [INF] HTTP GET / responded 200 in 365.3407 ms
+2025-08-23 18:52:09.203 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 80.6627 ms
+2025-08-23 18:52:14.477 +05:30 [INF] HTTP GET / responded 200 in 7.4366 ms
+2025-08-23 18:52:16.740 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:52:16.746 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:52:16.814 +05:30 [INF] Received HTTP response headers after 63.7119ms - 401
+2025-08-23 18:52:16.935 +05:30 [INF] HTTP GET /Questions responded 302 in 332.8381 ms
+2025-08-23 18:52:16.946 +05:30 [INF] HTTP GET /Error/Status responded 200 in 5.6773 ms
+2025-08-23 18:52:19.360 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 7.6773 ms
+2025-08-23 18:53:55.458 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 15758.5476 ms
+2025-08-23 18:54:29.710 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 1996.7563 ms
+2025-08-23 18:57:22.072 +05:30 [INF] HTTP GET /css/site.css responded 304 in 20262.0971 ms
+2025-08-23 18:57:22.076 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 20224.2812 ms
+2025-08-23 18:57:22.093 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 9.6440 ms
+2025-08-23 18:57:26.921 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 70.6506 ms
+2025-08-23 18:57:28.357 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:57:28.359 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:57:28.401 +05:30 [INF] Received HTTP response headers after 41.0844ms - 401
+2025-08-23 18:57:28.473 +05:30 [INF] HTTP GET /Questions responded 302 in 128.9343 ms
+2025-08-23 18:57:28.485 +05:30 [INF] HTTP GET /Error/Status responded 200 in 6.8800 ms
+2025-08-23 18:57:31.841 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 2.7722 ms
+2025-08-23 18:57:33.969 +05:30 [INF] HTTP GET / responded 200 in 13.1942 ms
+2025-08-23 18:58:16.085 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 3.8217 ms
+2025-08-23 18:58:18.094 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 2.8642 ms
+2025-08-23 18:58:20.046 +05:30 [INF] HTTP GET /Interviews responded 302 in 21.7212 ms
+2025-08-23 18:58:20.058 +05:30 [INF] HTTP GET /Account/Login responded 404 in 2.4149 ms
+2025-08-23 18:58:22.673 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 9.3935 ms
+2025-08-23 18:58:24.414 +05:30 [INF] HTTP GET /Interviews responded 302 in 1.7714 ms
+2025-08-23 18:58:24.426 +05:30 [INF] HTTP GET /Account/Login responded 404 in 2.7085 ms
+2025-08-23 18:58:31.691 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 4.2556 ms
+2025-08-23 18:58:34.491 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 18:58:34.494 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 18:58:34.518 +05:30 [INF] Received HTTP response headers after 23.325ms - 401
+2025-08-23 18:58:34.601 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.UnauthorizedAccessException: Unauthorized
+   at Interview.Mvc.Services.ApiErrorHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\ApiErrorHandler.cs:line 14
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\AiProvidersApiClient.cs:line 19
+   at Interview.Mvc.Controllers.AdminAiController.Index() in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AdminAiController.cs:line 11
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 18:58:34.687 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 202.7348 ms
+2025-08-23 18:58:44.464 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 5.5106 ms
+2025-08-23 18:58:46.636 +05:30 [INF] HTTP GET /Interviews responded 302 in 1.3943 ms
+2025-08-23 18:58:46.646 +05:30 [INF] HTTP GET /Account/Login responded 404 in 3.1148 ms
+2025-08-23 18:58:49.660 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 3.3447 ms
+2025-08-23 18:59:40.420 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 31.2774 ms
+2025-08-23 18:59:42.335 +05:30 [INF] HTTP GET / responded 200 in 6.5002 ms
+2025-08-23 18:59:43.947 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 9.5389 ms
+2025-08-23 18:59:45.390 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 2.9289 ms
+2025-08-23 18:59:46.692 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 15.2072 ms
+2025-08-23 18:59:48.109 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:59:48.112 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:59:48.142 +05:30 [INF] Received HTTP response headers after 29.8772ms - 401
+2025-08-23 18:59:48.243 +05:30 [INF] HTTP GET /Questions responded 302 in 142.4456 ms
+2025-08-23 18:59:48.254 +05:30 [INF] HTTP GET /Error/Status responded 200 in 4.0200 ms
+2025-08-23 18:59:49.803 +05:30 [INF] HTTP GET / responded 200 in 6.2193 ms
+2025-08-23 18:59:51.118 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:59:51.123 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 18:59:51.130 +05:30 [INF] Received HTTP response headers after 5.3799ms - 401
+2025-08-23 18:59:51.210 +05:30 [INF] HTTP GET /Questions responded 302 in 92.5567 ms
+2025-08-23 18:59:51.225 +05:30 [INF] HTTP GET /Error/Status responded 200 in 2.3380 ms
+2025-08-23 18:59:53.083 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 3.4195 ms
+2025-08-23 19:07:01.728 +05:30 [INF] HTTP GET / responded 200 in 278.7207 ms
+2025-08-23 19:07:05.434 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 57.4862 ms
+2025-08-23 19:07:07.620 +05:30 [INF] HTTP GET / responded 200 in 9.1654 ms
+2025-08-23 19:07:09.302 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 15.6410 ms
+2025-08-23 19:07:10.598 +05:30 [INF] HTTP GET / responded 200 in 3.8735 ms
+2025-08-23 19:07:11.453 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 6.3509 ms
+2025-08-23 19:07:12.455 +05:30 [INF] HTTP GET / responded 200 in 4.7632 ms
+2025-08-23 19:07:13.313 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 5.3913 ms
+2025-08-23 19:07:15.854 +05:30 [INF] HTTP GET / responded 200 in 4.8303 ms
+2025-08-23 19:10:45.122 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 20.7684 ms
+2025-08-23 19:10:51.844 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 9.1269 ms
+2025-08-23 19:10:51.965 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 54.3757 ms
+2025-08-23 19:25:30.141 +05:30 [INF] HTTP GET / responded 200 in 337.5384 ms
+2025-08-23 19:25:32.650 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 129.7552 ms
+2025-08-23 19:25:39.055 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 353.1728 ms
+2025-08-23 19:25:40.026 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 6.4158 ms
+2025-08-23 19:25:41.751 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 239.5431 ms
+2025-08-23 19:25:43.011 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 5.0832 ms
+2025-08-23 22:08:46.178 +05:30 [INF] HTTP GET / responded 200 in 7.5084 ms
+2025-08-23 22:08:46.217 +05:30 [INF] HTTP GET /css/site.css responded 304 in 10.4117 ms
+2025-08-23 22:08:48.153 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 6.0795 ms
+2025-08-23 22:08:55.784 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 13.2313 ms
+2025-08-23 22:09:00.276 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 4.4189 ms
+2025-08-23 22:09:00.348 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 9.3974 ms
+2025-08-23 22:10:04.334 +05:30 [INF] HTTP GET / responded 200 in 420.0393 ms
+2025-08-23 22:10:13.128 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 47.6002 ms
+2025-08-23 22:10:24.917 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 49.7938 ms
+2025-08-23 22:10:26.566 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 14.9404 ms
+2025-08-23 22:10:26.641 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.3482 ms
+2025-08-23 22:11:44.668 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 55.0720 ms
+2025-08-23 22:11:44.839 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 27.7243 ms
+2025-08-23 22:11:46.576 +05:30 [INF] HTTP GET / responded 200 in 26.0411 ms
+2025-08-23 22:11:46.822 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 68.1804 ms
+2025-08-23 22:13:12.764 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 22:13:12.782 +05:30 [INF] API CALL: GET "https://localhost:7173/api/aiproviders"
+2025-08-23 22:13:12.790 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 22:13:12.935 +05:30 [INF] Received HTTP response headers after 140.4806ms - 404
+2025-08-23 22:13:12.939 +05:30 [INF] API RESP: 404 for GET "https://localhost:7173/Account/Login?ReturnUrl=%2Fapi%2Faiproviders"
+2025-08-23 22:13:12.942 +05:30 [INF] End processing HTTP request after 184.7251ms - 404
+2025-08-23 22:13:13.097 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:13:13.191 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 696.8984 ms
+2025-08-23 22:13:13.263 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 51.8202 ms
+2025-08-23 22:13:15.146 +05:30 [INF] HTTP GET / responded 200 in 18.6768 ms
+2025-08-23 22:13:15.374 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 158.2023 ms
+2025-08-23 22:13:17.524 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 7.9388 ms
+2025-08-23 22:13:17.581 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.3001 ms
+2025-08-23 22:13:26.160 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 16.3953 ms
+2025-08-23 22:13:26.280 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 55.7434 ms
+2025-08-23 22:14:03.303 +05:30 [INF] Start processing HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 22:14:03.305 +05:30 [INF] Sending HTTP request POST https://localhost:7173/api/auth/login
+2025-08-23 22:14:05.981 +05:30 [INF] Received HTTP response headers after 2673.7588ms - 200
+2025-08-23 22:14:05.982 +05:30 [INF] End processing HTTP request after 2678.6595ms - 200
+2025-08-23 22:14:06.012 +05:30 [INF] HTTP POST /Auth/Login responded 302 in 6109.7821 ms
+2025-08-23 22:14:06.122 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:14:06.123 +05:30 [INF] API CALL: GET "https://localhost:7173/api/questions?pageNumber=1&pageSize=10&sortBy=createdUtc&sortDir=desc"
+2025-08-23 22:14:06.124 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:14:06.145 +05:30 [INF] Received HTTP response headers after 19.7793ms - 404
+2025-08-23 22:14:06.146 +05:30 [INF] API RESP: 404 for GET "https://localhost:7173/Account/Login?ReturnUrl=%2Fapi%2Fquestions%3FpageNumber%3D1%26pageSize%3D10%26sortBy%3DcreatedUtc%26sortDir%3Ddesc"
+2025-08-23 22:14:06.147 +05:30 [INF] End processing HTTP request after 25.1445ms - 404
+2025-08-23 22:14:06.208 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct)
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:14:06.217 +05:30 [ERR] HTTP GET /Questions responded 500 in 191.7356 ms
+2025-08-23 22:14:06.300 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 22.2159 ms
+2025-08-23 22:14:23.726 +05:30 [INF] HTTP GET / responded 200 in 15.2197 ms
+2025-08-23 22:14:23.807 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 12.3671 ms
+2025-08-23 22:14:25.549 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:14:25.551 +05:30 [INF] API CALL: GET "https://localhost:7173/api/questions?pageNumber=1&pageSize=10&sortBy=createdUtc&sortDir=desc"
+2025-08-23 22:14:25.553 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:14:25.578 +05:30 [INF] Received HTTP response headers after 13.7958ms - 404
+2025-08-23 22:14:25.581 +05:30 [INF] API RESP: 404 for GET "https://localhost:7173/Account/Login?ReturnUrl=%2Fapi%2Fquestions%3FpageNumber%3D1%26pageSize%3D10%26sortBy%3DcreatedUtc%26sortDir%3Ddesc"
+2025-08-23 22:14:25.585 +05:30 [INF] End processing HTTP request after 35.8403ms - 404
+2025-08-23 22:14:25.757 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct)
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:14:25.773 +05:30 [ERR] HTTP GET /Questions responded 500 in 225.4385 ms
+2025-08-23 22:14:25.862 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 26.6092 ms
+2025-08-23 22:14:36.933 +05:30 [INF] HTTP GET / responded 200 in 79.5095 ms
+2025-08-23 22:14:36.938 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.7440 ms
+2025-08-23 22:14:38.926 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 223.1746 ms
+2025-08-23 22:14:38.946 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 13.7835 ms
+2025-08-23 22:14:52.228 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 22:14:52.238 +05:30 [INF] API CALL: GET "https://localhost:7173/api/aiproviders"
+2025-08-23 22:14:52.243 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/aiproviders
+2025-08-23 22:14:52.304 +05:30 [INF] Received HTTP response headers after 60.127ms - 404
+2025-08-23 22:14:52.311 +05:30 [INF] API RESP: 404 for GET "https://localhost:7173/Account/Login?ReturnUrl=%2Fapi%2Faiproviders"
+2025-08-23 22:14:52.313 +05:30 [INF] End processing HTTP request after 85.3696ms - 404
+2025-08-23 22:14:52.457 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.AiProvidersApiClient.GetAllAsync(CancellationToken ct)
+   at Interview.Mvc.Controllers.AdminAiController.Index()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:14:52.479 +05:30 [ERR] HTTP GET /AdminAi responded 500 in 259.2515 ms
+2025-08-23 22:14:52.614 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 37.9726 ms
+2025-08-23 22:14:55.822 +05:30 [INF] HTTP GET /Interview/Live responded 200 in 42.4771 ms
+2025-08-23 22:14:55.881 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.5622 ms
+2025-08-23 22:14:59.570 +05:30 [INF] HTTP GET / responded 200 in 22.2187 ms
+2025-08-23 22:14:59.608 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.9962 ms
+2025-08-23 22:21:06.462 +05:30 [INF] HTTP GET / responded 200 in 25.4934 ms
+2025-08-23 22:21:06.565 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.3183 ms
+2025-08-23 22:21:19.907 +05:30 [INF] HTTP GET /Account/Login responded 404 in 10.2187 ms
+2025-08-23 22:21:19.966 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.2182 ms
+2025-08-23 22:21:21.398 +05:30 [INF] HTTP GET /Account/Login responded 404 in 12.9183 ms
+2025-08-23 22:21:21.586 +05:30 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 51.7343 ms
+2025-08-23 22:32:49.045 +05:30 [INF] HTTP GET / responded 200 in 317.1970 ms
+2025-08-23 22:33:07.577 +05:30 [INF] Start processing HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:33:07.596 +05:30 [INF] API CALL: GET "https://localhost:7173/api/questions?pageNumber=1&pageSize=10&sortBy=createdUtc&sortDir=desc"
+2025-08-23 22:33:07.605 +05:30 [INF] Sending HTTP request GET https://localhost:7173/api/questions?*
+2025-08-23 22:33:07.731 +05:30 [INF] Received HTTP response headers after 120.4013ms - 404
+2025-08-23 22:33:07.738 +05:30 [INF] API RESP: 404 for GET "https://localhost:7173/Account/Login?ReturnUrl=%2Fapi%2Fquestions%3FpageNumber%3D1%26pageSize%3D10%26sortBy%3DcreatedUtc%26sortDir%3Ddesc"
+2025-08-23 22:33:07.743 +05:30 [INF] End processing HTTP request after 188.613ms - 404
+2025-08-23 22:33:07.932 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Interview.Mvc.Services.QuestionsApiClient.SearchAsync(PagedRequest request, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Services\QuestionsApiClient.cs:line 21
+   at Interview.Mvc.Controllers.QuestionsController.Index(PagedRequest request) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\QuestionsController.cs:line 14
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:33:08.112 +05:30 [ERR] HTTP GET /Questions responded 500 in 872.0787 ms
+2025-08-23 22:33:11.542 +05:30 [INF] HTTP GET / responded 200 in 17.8193 ms
+2025-08-23 22:33:14.212 +05:30 [INF] HTTP POST /Auth/Logout responded 302 in 22.9222 ms
+2025-08-23 22:33:14.236 +05:30 [INF] HTTP GET / responded 200 in 11.0254 ms
+2025-08-23 22:33:15.958 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 38.6993 ms
+2025-08-23 22:33:17.423 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 13.9310 ms
+2025-08-23 22:33:18.521 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 6.5140 ms
+2025-08-23 22:33:25.279 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 29.4339 ms
+2025-08-23 22:33:30.188 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 7.9174 ms
+2025-08-23 22:33:55.264 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 5.5192 ms
+2025-08-23 22:34:18.921 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at System.Net.Http.Json.HttpClientJsonExtensions.PostAsJsonAsync[TValue](HttpClient client, String requestUri, TValue value, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Interview.Mvc.Controllers.AuthController.Login(String email, String password) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Mvc\Controllers\AuthController.cs:line 22
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:34:18.995 +05:30 [ERR] HTTP POST /Auth/Login responded 500 in 131.5348 ms
+2025-08-23 22:38:09.474 +05:30 [INF] HTTP GET / responded 200 in 228.4104 ms
+2025-08-23 22:38:22.758 +05:30 [INF] HTTP GET / responded 200 in 46.2203 ms
+2025-08-23 22:38:25.623 +05:30 [INF] HTTP GET / responded 200 in 62.2611 ms
+2025-08-23 22:38:35.016 +05:30 [INF] HTTP GET / responded 200 in 19.5678 ms
+2025-08-23 22:39:12.906 +05:30 [INF] HTTP GET / responded 200 in 21.7213 ms
+2025-08-23 22:39:24.403 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 147.6894 ms
+2025-08-23 22:43:40.534 +05:30 [INF] HTTP GET / responded 200 in 18.8000 ms
+2025-08-23 22:43:42.875 +05:30 [INF] HTTP GET / responded 200 in 4.3525 ms
+2025-08-23 22:43:42.956 +05:30 [INF] HTTP GET /css/site.css responded 200 in 50.1885 ms
+2025-08-23 22:43:43.255 +05:30 [INF] HTTP GET /favicon.ico responded 200 in 26.0956 ms
+2025-08-23 22:43:56.025 +05:30 [INF] HTTP GET / responded 200 in 3.0344 ms
+2025-08-23 22:43:56.052 +05:30 [INF] HTTP GET /css/site.css responded 200 in 2.8964 ms
+2025-08-23 22:43:56.239 +05:30 [INF] HTTP GET /favicon.ico responded 200 in 1.9270 ms
+2025-08-23 22:51:22.419 +05:30 [INF] HTTP GET / responded 200 in 61.7505 ms
+2025-08-23 22:51:37.394 +05:30 [INF] HTTP GET / responded 200 in 3.0686 ms
+2025-08-23 22:51:37.435 +05:30 [INF] HTTP GET /css/site.css responded 200 in 1.3339 ms
+2025-08-23 22:51:37.728 +05:30 [INF] HTTP GET /favicon.ico responded 200 in 1.1066 ms
+2025-08-23 22:51:44.875 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 12.8668 ms
+2025-08-23 22:51:49.592 +05:30 [INF] HTTP GET /Auth/login responded 200 in 44.7082 ms
+2025-08-23 22:52:12.862 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at System.Net.Http.Json.HttpClientJsonExtensions.PostAsJsonAsync[TValue](HttpClient client, String requestUri, TValue value, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Interview.Mvc.Controllers.AuthController.Login(String email, String password)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 22:52:12.903 +05:30 [ERR] HTTP POST /Auth/login responded 500 in 258.2830 ms
+2025-08-23 22:52:39.245 +05:30 [INF] HTTP GET / responded 200 in 5.4935 ms
+2025-08-23 22:52:39.279 +05:30 [INF] HTTP GET /css/site.css responded 200 in 5.3175 ms
+2025-08-23 22:52:39.486 +05:30 [INF] HTTP GET /favicon.ico responded 200 in 3.8205 ms
+2025-08-23 22:54:19.830 +05:30 [INF] HTTP GET / responded 200 in 13.3349 ms
+2025-08-23 22:54:26.482 +05:30 [INF] HTTP GET /api/Auth/login responded 405 in 14.4934 ms
+2025-08-23 22:54:32.501 +05:30 [INF] HTTP GET /Auth/Login responded 200 in 15.8640 ms

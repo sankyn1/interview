@@ -1,0 +1,18 @@
+﻿<div class="toast-container">
+    <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+            <div class="toast-body" id="toastBody">Saved</div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+    </div>
+</div>
+<script>
+    function showToast(message, type) {
+        const toastEl = document.getElementById('appToast');
+        const toastBody = document.getElementById('toastBody');
+        toastBody.textContent = message;
+        toastEl.classList.remove('text-bg-dark','text-bg-success','text-bg-danger','text-bg-warning');
+        toastEl.classList.add(type === 'error' ? 'text-bg-danger' : (type === 'warn' ? 'text-bg-warning' : 'text-bg-success'));
+        const t = new bootstrap.Toast(toastEl, { delay: 2200 }); t.show();
+    }
+</script>

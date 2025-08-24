@@ -1,0 +1,71 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor Ctx
+@{
+    var email = Ctx.HttpContext?.Request.Cookies["ui_email"];
+    var isAuth = !string.IsNullOrWhiteSpace(Ctx.HttpContext?.Request.Cookies["auth_token"]);
+}
+<div class="d-flex align-items-center justify-content-between w-100">
+    <button id="btnSidebar" class="btn btn-sm btn-outline-secondary d-md-none"><i class="bi bi-list"></i></button>
+    <div class="d-flex align-items-center gap-2">
+        <button id="btnSidebar" class="btn btn-light btn-sm d-lg-none"><i class="bi bi-list"></i></button>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@ViewData["Title"]</li>
+            </ol>
+        </nav>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+        <button id="btnTheme" class="btn btn-sm btn-outline-secondary" title="Toggle theme"><i class="bi bi-sun"></i></button>
+        @if (isAuth)
+        {
+            <div class="dropdown">
+                <button class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">
+                    <i class="bi bi-person-circle"></i> @email
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li>
+                        <form asp-controller="Auth" asp-action="Logout" method="post">
+                            @Html.AntiForgeryToken()
+                            <button class="dropdown-item" type="submit"><i class="bi bi-box-arrow-right"></i> Logout</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        }
+        else
+        {
+            <a href="~/Auth/Login" class="btn btn-sm btn-primary">Login</a>
+        }
+    </div>
+</div>
+@* <div class="d-flex align-items-center justify-content-between w-100">
+    <div class="d-flex align-items-center gap-2">
+        <button id="btnSidebar" class="btn btn-light btn-sm d-lg-none"><i class="bi bi-list"></i></button>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@ViewData["Title"]</li>
+            </ol>
+        </nav>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+        <div class="d-none d-md-block">
+            <input class="form-control form-control-sm" placeholder="Search…" />
+        </div>
+        <button id="btnTheme" class="btn btn-outline-secondary btn-sm" title="Toggle theme"><i class="bi bi-brightness-high"></i></button>
+        <div class="dropdown">
+            <button class="btn btn-primary btn-sm dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-person-circle me-1"></i> Account</button>
+            <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" asp-controller="Auth" asp-action="Login">Login</a></li>
+                <li>
+                    <form method="post" asp-controller="Auth" asp-action="Logout" class="px-3 py-1">
+                        @Html.AntiForgeryToken()
+                        <button class="btn btn-link p-0">Logout</button>
+                    </form>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div> *@

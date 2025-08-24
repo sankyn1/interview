@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Interview Room";
+}
+@section PageHeader {
+    <div class="page-header"><div class="page-title">@ViewBag.InterviewTitle</div><div class="text-secondary">Candidate Room</div></div>
+}
+<div class="row g-3">
+    <div class="col-lg-8">
+        <div class="card p-3">
+            <h5>Camera & Mic</h5>
+            <video id="cam" autoplay playsinline style="width:100%;border-radius:12px;border:1px solid var(--border)"></video>
+            <div class="mt-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary" id="btnStart">Start</button>
+                <button class="btn btn-sm btn-outline-secondary" id="btnStop">Stop</button>
+            </div>
+        </div>
+        <div class="card p-3 mt-3">
+            <h5>Code Pad</h5>
+            <textarea id="pad" class="form-control" rows="10" placeholder="Write code here..."></textarea>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card p-3">
+            <h5>Instructions</h5>
+            <p>Please keep your camera and microphone on. The interviewer will guide you.</p>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        let stream;
+        document.getElementById('btnStart').onclick = async () => {
+          stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+          document.getElementById('cam').srcObject = stream;
+        };
+        document.getElementById('btnStop').onclick = () => {
+          if (!stream) return;
+          stream.getTracks().forEach(t => t.stop());
+          document.getElementById('cam').srcObject = null;
+        };
+    </script>
+}

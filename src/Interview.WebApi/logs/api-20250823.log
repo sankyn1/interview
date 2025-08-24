@@ -1,0 +1,807 @@
+2025-08-23 08:53:40.752 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 08:53:40.790 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 08:53:44.143 +05:30 [INF] HTTP GET / responded 404 in 35.9345 ms
+2025-08-23 08:54:03.471 +05:30 [INF] HTTP GET /api/questions responded 200 in 567.1305 ms
+2025-08-23 09:27:30.182 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 09:27:30.233 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 09:27:32.167 +05:30 [INF] HTTP GET / responded 404 in 20.3265 ms
+2025-08-23 09:27:57.521 +05:30 [INF] HTTP GET /api/questions responded 200 in 239.9012 ms
+2025-08-23 09:28:15.889 +05:30 [INF] HTTP GET /api/questions responded 200 in 83.4123 ms
+2025-08-23 09:28:18.609 +05:30 [INF] HTTP GET /api/questions responded 200 in 17.3898 ms
+2025-08-23 09:30:19.334 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 09:30:19.367 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 09:33:49.731 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 09:33:49.779 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 10:01:39.457 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 10:01:39.661 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 10:01:46.326 +05:30 [INF] HTTP GET / responded 404 in 75.3941 ms
+2025-08-23 10:02:13.595 +05:30 [ERR] Unhandled exception at /api/aiproviders
+System.InvalidOperationException: Missing Security:EncryptionKeyB64 (base64 32 bytes).
+   at Interview.Infrastructure.Security.SecretCrypto..ctor(IConfiguration config) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Security\SecretCrypto.cs:line 21
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method169(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 10:02:13.666 +05:30 [ERR] HTTP GET /api/aiproviders responded 500 in 16993.8311 ms
+2025-08-23 10:11:56.420 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 10:11:56.648 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 10:11:57.881 +05:30 [INF] HTTP GET / responded 404 in 18.6551 ms
+2025-08-23 10:12:00.788 +05:30 [ERR] Failed executing DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."Name", a."Kind", a."Model", a."IsEnabled", a."MaxRequestsPerDay", a."MaxTokensPerDay", a."CreatedUtc", a."UpdatedUtc"
+FROM ai_providers AS a
+ORDER BY a."Name"
+2025-08-23 10:12:00.956 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Interview.Infrastructure.Persistence.InterviewDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_providers" does not exist
+
+POSITION: 143
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_providers" does not exist
+    Position: 143
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_providers" does not exist
+
+POSITION: 143
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_providers" does not exist
+    Position: 143
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 10:12:01.366 +05:30 [ERR] Unhandled exception at /api/aiproviders
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_providers" does not exist
+
+POSITION: 143
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Interview.Infrastructure.Ai.AiProviderService.GetAllAsync(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiProviderService.cs:line 21
+   at Interview.WebApi.Controllers.AiProvidersController.GetAll(CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiProvidersController.cs:line 15
+   at lambda_method165(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_providers" does not exist
+    Position: 143
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 10:12:01.528 +05:30 [ERR] HTTP GET /api/aiproviders responded 500 in 1096.2964 ms
+2025-08-23 10:25:52.839 +05:30 [ERR] Failed executing DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM ai_providers AS a)
+2025-08-23 10:25:52.907 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Interview.Infrastructure.Persistence.InterviewDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_providers" does not exist
+
+POSITION: 41
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_providers" does not exist
+    Position: 41
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_providers" does not exist
+
+POSITION: 41
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_providers" does not exist
+    Position: 41
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 10:27:26.937 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 10:27:27.046 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 10:27:29.922 +05:30 [INF] HTTP GET / responded 404 in 19.9444 ms
+2025-08-23 10:27:37.683 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 138.7365 ms
+2025-08-23 10:27:54.171 +05:30 [INF] HTTP GET /api/aiproviders/7ed01b13-e58d-41be-b526-a992a9c234bc responded 200 in 186.0353 ms
+2025-08-23 10:28:10.853 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 20.2435 ms
+2025-08-23 10:28:27.593 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 9.1966 ms
+2025-08-23 10:50:51.845 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 10:50:52.016 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 10:50:57.043 +05:30 [INF] HTTP GET / responded 404 in 68.2269 ms
+2025-08-23 10:50:57.087 +05:30 [INF] HTTP POST /api/ai/generate responded 401 in 119.3510 ms
+2025-08-23 10:52:12.311 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 323.2324 ms
+2025-08-23 10:52:12.431 +05:30 [INF] HTTP GET /api/questions responded 403 in 2.6344 ms
+2025-08-23 10:52:24.745 +05:30 [INF] HTTP GET /api/questions responded 403 in 5.9034 ms
+2025-08-23 10:52:30.360 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.InvalidOperationException: No enabled AI provider.
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 24
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method180(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 10:52:30.461 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 616.4219 ms
+2025-08-23 10:54:17.090 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.InvalidOperationException: No enabled AI provider.
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 24
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method180(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 10:54:17.094 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 41618.3557 ms
+2025-08-23 10:54:28.993 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.2880 ms
+2025-08-23 10:57:04.109 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.2491 ms
+2025-08-23 10:57:19.117 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.InvalidOperationException: No enabled AI provider.
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 24
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method196(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 10:57:19.133 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 1279.6745 ms
+2025-08-23 10:57:37.224 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.4374 ms
+2025-08-23 10:57:54.269 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.2290 ms
+2025-08-23 10:57:58.292 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.7799 ms
+2025-08-23 10:58:10.937 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.1820 ms
+2025-08-23 10:58:29.303 +05:30 [INF] HTTP GET /api/aiproviders responded 403 in 0.1933 ms
+2025-08-23 10:59:52.724 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 119.5301 ms
+2025-08-23 10:59:52.901 +05:30 [INF] HTTP GET /api/questions responded 200 in 140.0816 ms
+2025-08-23 10:59:57.382 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 27.3776 ms
+2025-08-23 11:08:53.573 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 11:08:53.637 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 11:08:54.815 +05:30 [INF] HTTP GET / responded 404 in 20.3741 ms
+2025-08-23 11:08:58.656 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 183.7355 ms
+2025-08-23 11:09:47.907 +05:30 [INF] HTTP POST /api/aiproviders responded 201 in 184.8220 ms
+2025-08-23 11:09:47.930 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 6.7196 ms
+2025-08-23 11:10:02.491 +05:30 [ERR] Failed executing DbCommand (12ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__provider_Id_1='?' (DbType = Guid), @__day_2='?' (DbType = Date)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."Day", a."ProviderId", a."Requests", a."TokensUsed", a."UpdatedUtc", a."UserId"
+FROM ai_usage AS a
+WHERE a."UserId" = @__userId_0 AND a."ProviderId" = @__provider_Id_1 AND a."Day" = @__day_2
+LIMIT 1
+2025-08-23 11:10:02.524 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Interview.Infrastructure.Persistence.InterviewDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 11:10:02.647 +05:30 [ERR] Unhandled exception at /api/ai/generate
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Interview.Infrastructure.Ai.AiUsageService.EnsureWithinLimitsAsync(Guid userId, AiProvider provider, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiUsageService.cs:line 15
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 26
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method296(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 11:10:02.673 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 1709.3337 ms
+2025-08-23 11:10:40.082 +05:30 [ERR] Failed executing DbCommand (17ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__provider_Id_1='?' (DbType = Guid), @__day_2='?' (DbType = Date)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."Day", a."ProviderId", a."Requests", a."TokensUsed", a."UpdatedUtc", a."UserId"
+FROM ai_usage AS a
+WHERE a."UserId" = @__userId_0 AND a."ProviderId" = @__provider_Id_1 AND a."Day" = @__day_2
+LIMIT 1
+2025-08-23 11:10:40.086 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'Interview.Infrastructure.Persistence.InterviewDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 11:10:40.212 +05:30 [ERR] Unhandled exception at /api/ai/generate
+Npgsql.PostgresException (0x80004005): 42P01: relation "ai_usage" does not exist
+
+POSITION: 104
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Interview.Infrastructure.Ai.AiUsageService.EnsureWithinLimitsAsync(Guid userId, AiProvider provider, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiUsageService.cs:line 15
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 26
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method296(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "ai_usage" does not exist
+    Position: 104
+    File: parse_relation.c
+    Line: 1452
+    Routine: parserOpenTable
+2025-08-23 11:10:40.220 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 25733.9669 ms
+2025-08-23 11:14:18.283 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 11:14:18.328 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 11:14:19.545 +05:30 [INF] HTTP GET / responded 404 in 17.0828 ms
+2025-08-23 11:15:54.829 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Interview.Infrastructure.Ai.StubAiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\StubAiProviderClient.cs:line 27
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 28
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 11:15:54.908 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 88558.9327 ms
+2025-08-23 11:19:08.289 +05:30 [INF] HTTP POST /api/ai/generate responded 200 in 982.8965 ms
+2025-08-23 11:48:08.288 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 11:48:08.343 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 11:48:10.869 +05:30 [INF] HTTP GET / responded 404 in 20.5159 ms
+2025-08-23 11:48:42.304 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:48:42.313 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:48:47.357 +05:30 [INF] Received HTTP response headers after 5037.9561ms - 200
+2025-08-23 11:48:47.365 +05:30 [INF] End processing HTTP request after 5068.6011ms - 200
+2025-08-23 11:48:47.588 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Interview.Infrastructure.Ai.GeminiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\GeminiProviderClient.cs:line 46
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 32
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 11:48:47.652 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 5698.6375 ms
+2025-08-23 11:50:23.185 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:50:23.189 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:50:28.258 +05:30 [INF] Received HTTP response headers after 5067.5236ms - 200
+2025-08-23 11:50:28.261 +05:30 [INF] End processing HTTP request after 5078.1556ms - 200
+2025-08-23 11:50:57.662 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Interview.Infrastructure.Ai.GeminiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\GeminiProviderClient.cs:line 46
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 32
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 21
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 11:50:57.667 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 91012.7162 ms
+2025-08-23 11:51:27.832 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:51:27.839 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 11:51:32.933 +05:30 [INF] Received HTTP response headers after 5093.0693ms - 200
+2025-08-23 11:51:32.941 +05:30 [INF] End processing HTTP request after 5109.1135ms - 200
+2025-08-23 12:15:34.777 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 12:15:34.838 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 12:15:37.371 +05:30 [INF] HTTP GET / responded 404 in 34.1630 ms
+2025-08-23 12:16:16.771 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:16:16.777 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:16:21.632 +05:30 [INF] Received HTTP response headers after 4850.8018ms - 200
+2025-08-23 12:16:21.635 +05:30 [INF] End processing HTTP request after 4871.7028ms - 200
+2025-08-23 12:16:21.812 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Interview.Infrastructure.Ai.GeminiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\GeminiProviderClient.cs:line 46
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, ClaimsPrincipal user, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 30
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 25
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 12:16:21.880 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 8174.4156 ms
+2025-08-23 12:16:55.385 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:16:55.386 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:17:00.416 +05:30 [INF] Received HTTP response headers after 5028.3601ms - 200
+2025-08-23 12:17:00.419 +05:30 [INF] End processing HTTP request after 5034.456ms - 200
+2025-08-23 12:18:00.493 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Interview.Infrastructure.Ai.GeminiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\GeminiProviderClient.cs:line 46
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, ClaimsPrincipal user, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 30
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 25
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 12:18:00.497 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 72633.1865 ms
+2025-08-23 12:18:10.465 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 122.6908 ms
+2025-08-23 12:18:17.998 +05:30 [INF] HTTP GET /api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 200 in 25.6402 ms
+2025-08-23 12:19:59.871 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 12:19:59.943 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 12:20:03.433 +05:30 [INF] HTTP GET / responded 404 in 23.0909 ms
+2025-08-23 12:20:05.408 +05:30 [INF] HTTP GET /api/questions responded 200 in 310.2273 ms
+2025-08-23 12:20:10.247 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 102.5622 ms
+2025-08-23 12:20:13.384 +05:30 [INF] HTTP GET /api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 200 in 18.8352 ms
+2025-08-23 12:20:59.238 +05:30 [INF] HTTP GET /api/aiproviders/e7252ee1-e68e-4a9f-9c2b-5754fec34976 responded 200 in 14.1262 ms
+2025-08-23 12:22:59.050 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 13.8193 ms
+2025-08-23 12:23:25.743 +05:30 [INF] HTTP POST /api/aiproviders responded 201 in 211.8908 ms
+2025-08-23 12:23:25.771 +05:30 [INF] HTTP GET /api/aiproviders responded 200 in 2.8530 ms
+2025-08-23 12:23:41.641 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:23:41.647 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:23:47.713 +05:30 [INF] Received HTTP response headers after 6059.7287ms - 200
+2025-08-23 12:23:47.722 +05:30 [INF] End processing HTTP request after 6085.6328ms - 200
+2025-08-23 12:35:34.147 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Interview.Infrastructure.Ai.GeminiProviderClient.GenerateAsync(AiProvider provider, AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\GeminiProviderClient.cs:line 46
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, ClaimsPrincipal user, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 30
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 25
+   at lambda_method335(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 12:35:34.225 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 718771.8282 ms
+2025-08-23 12:37:10.353 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 12:37:10.406 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 12:37:11.429 +05:30 [INF] HTTP GET / responded 404 in 16.9649 ms
+2025-08-23 12:37:21.708 +05:30 [INF] Start processing HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:37:21.715 +05:30 [INF] Sending HTTP request POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?*
+2025-08-23 12:37:27.805 +05:30 [INF] Received HTTP response headers after 6084.8848ms - 200
+2025-08-23 12:37:27.809 +05:30 [INF] End processing HTTP request after 6111.7564ms - 200
+2025-08-23 12:37:53.697 +05:30 [INF] HTTP POST /api/ai/generate responded 200 in 32231.7912 ms
+2025-08-23 12:38:42.730 +05:30 [ERR] Unhandled exception at /api/ai/generate
+System.InvalidOperationException: Daily token limit reached.
+   at Interview.Infrastructure.Ai.AiUsageService.EnsureWithinLimitsAsync(Guid userId, AiProvider provider, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiUsageService.cs:line 21
+   at Interview.Infrastructure.Ai.AiRouter.GenerateAsync(Guid userId, AiGenerateRequest req, ClaimsPrincipal user, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.Infrastructure\Ai\AiRouter.cs:line 25
+   at Interview.WebApi.Controllers.AiController.Generate(AiGenerateRequest req, CancellationToken ct) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Controllers\AiController.cs:line 25
+   at lambda_method167(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Interview.WebApi.Middleware.ErrorHandlingMiddleware.Invoke(HttpContext ctx) in D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\Middleware\ErrorHandlingMiddleware.cs:line 14
+2025-08-23 12:38:42.798 +05:30 [ERR] HTTP POST /api/ai/generate responded 500 in 294.6102 ms
+2025-08-23 12:50:31.681 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 12:50:31.737 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 12:50:34.183 +05:30 [INF] HTTP GET / responded 404 in 23.5412 ms
+2025-08-23 13:01:05.967 +05:30 [INF] HTTP POST /api/recordings responded 401 in 17.2262 ms
+2025-08-23 13:02:09.679 +05:30 [INF] HTTP POST /api/recordings responded 401 in 4.7749 ms
+2025-08-23 13:02:34.851 +05:30 [INF] HTTP GET /api/questions responded 401 in 1.2287 ms
+2025-08-23 13:03:11.656 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 383.5174 ms
+2025-08-23 13:03:11.916 +05:30 [INF] HTTP GET /api/questions responded 200 in 138.8950 ms
+2025-08-23 13:03:27.050 +05:30 [INF] HTTP POST /api/recordings responded 401 in 3.9896 ms
+2025-08-23 13:03:59.739 +05:30 [INF] HTTP POST /api/recordings responded 401 in 1.3657 ms
+2025-08-23 13:07:16.733 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 13:07:16.790 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 13:07:17.949 +05:30 [INF] HTTP GET / responded 404 in 23.9238 ms
+2025-08-23 13:07:39.700 +05:30 [INF] HTTP POST /api/recordings responded 401 in 26.7128 ms
+2025-08-23 13:14:44.868 +05:30 [INF] HTTP POST /api/recordings responded 401 in 6.4661 ms
+2025-08-23 13:15:12.975 +05:30 [ERR] HTTP GET /swagger/v1/swagger.json responded 500 in 30.9998 ms
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Error reading parameter(s) for action Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi) as [FromForm] attribute used with IFormFile. Please refer to https://github.com/domaindrivendev/Swashbuckle.AspNetCore/tree/master/docs/configure-and-customize-swaggergen.md#handle-forms-and-file-uploads for more information
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parameterGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 13:15:12.992 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Error reading parameter(s) for action Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi) as [FromForm] attribute used with IFormFile. Please refer to https://github.com/domaindrivendev/Swashbuckle.AspNetCore/tree/master/docs/configure-and-customize-swaggergen.md#handle-forms-and-file-uploads for more information
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parameterGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 13:15:23.655 +05:30 [ERR] HTTP GET /swagger/v1/swagger.json responded 500 in 17.3191 ms
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Error reading parameter(s) for action Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi) as [FromForm] attribute used with IFormFile. Please refer to https://github.com/domaindrivendev/Swashbuckle.AspNetCore/tree/master/docs/configure-and-customize-swaggergen.md#handle-forms-and-file-uploads for more information
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parameterGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-08-23 13:15:23.660 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Error reading parameter(s) for action Interview.WebApi.Controllers.RecordingsController.Upload (Interview.WebApi) as [FromForm] attribute used with IFormFile. Please refer to https://github.com/domaindrivendev/Swashbuckle.AspNetCore/tree/master/docs/configure-and-customize-swaggergen.md#handle-forms-and-file-uploads for more information
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parameterGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParametersAsync(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository, Func`3 parametersGenerator, Func`3 bodyGenerator, Func`3 applyFilters)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationAsync(OpenApiDocument document, ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-08-23 13:15:52.376 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 13:15:52.428 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 13:15:54.860 +05:30 [INF] HTTP GET / responded 404 in 22.3838 ms
+2025-08-23 13:15:55.325 +05:30 [INF] HTTP GET /api/questions responded 200 in 330.4081 ms
+2025-08-23 13:16:05.411 +05:30 [INF] HTTP POST /api/recordings responded 401 in 10.7989 ms
+2025-08-23 13:16:18.197 +05:30 [INF] HTTP POST /api/recordings responded 401 in 12.3148 ms
+2025-08-23 13:59:53.353 +05:30 [INF] HTTP POST /api/recordings responded 401 in 0.6606 ms
+2025-08-23 14:04:22.243 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 14:04:22.287 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 14:04:23.337 +05:30 [INF] HTTP GET / responded 404 in 30.1788 ms
+2025-08-23 14:04:34.478 +05:30 [INF] HTTP POST /api/recordings responded 401 in 24.7701 ms
+2025-08-23 14:04:40.866 +05:30 [INF] HTTP GET /api/questions responded 200 in 641.4238 ms
+2025-08-23 14:06:56.561 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 14:06:56.613 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 14:06:58.710 +05:30 [INF] HTTP GET / responded 404 in 42.9562 ms
+2025-08-23 14:07:02.571 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 118.5829 ms
+2025-08-23 14:07:24.428 +05:30 [INF] HTTP POST /api/Recordings responded 401 in 21.6691 ms
+2025-08-23 14:07:53.769 +05:30 [INF] HTTP POST /api/recordings responded 401 in 2.2283 ms
+2025-08-23 14:08:19.984 +05:30 [INF] HTTP POST /api/recordings responded 401 in 2.1090 ms
+2025-08-23 14:28:33.541 +05:30 [INF] HTTP POST /api/recordings responded 401 in 11670.3861 ms
+2025-08-23 14:29:24.605 +05:30 [INF] HTTP POST /api/recordings responded 401 in 32832.6639 ms
+2025-08-23 14:30:52.921 +05:30 [INF] Saved recording D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\App_Data\recordings\20250823090052-b6100cb8cd6742c287c39498f06527c0-recording-1755939650498.webm (video/webm) size=32039
+2025-08-23 14:30:57.634 +05:30 [INF] HTTP POST /api/recordings responded 201 in 7100.1361 ms
+2025-08-23 14:32:26.195 +05:30 [INF] Saved recording D:\manektech\R&D\MVCInterview\Interview\src\Interview.WebApi\App_Data\recordings\20250823090226-624e759bd45447058c46caef9f1d9826-recording-1755939743419.webm (video/webm) size=1234381
+2025-08-23 14:32:26.259 +05:30 [INF] HTTP POST /api/recordings responded 201 in 2805.0138 ms
+2025-08-23 18:16:50.334 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 18:16:50.442 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 18:16:54.477 +05:30 [INF] HTTP GET / responded 404 in 95.6320 ms
+2025-08-23 18:17:05.603 +05:30 [INF] HTTP GET /api/questions responded 401 in 10.0385 ms
+2025-08-23 18:17:09.300 +05:30 [INF] HTTP GET /api/questions responded 401 in 6.9479 ms
+2025-08-23 18:39:23.987 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 18:39:24.037 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 18:39:26.069 +05:30 [INF] HTTP GET / responded 404 in 27.8028 ms
+2025-08-23 18:40:15.682 +05:30 [INF] HTTP GET /api/questions responded 401 in 20.3273 ms
+2025-08-23 18:40:22.971 +05:30 [INF] HTTP GET /api/questions responded 401 in 1.7401 ms
+2025-08-23 18:40:47.104 +05:30 [INF] HTTP GET /api/questions responded 401 in 3.1198 ms
+2025-08-23 18:52:08.466 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 18:52:08.508 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 18:52:10.995 +05:30 [INF] HTTP GET / responded 404 in 21.4379 ms
+2025-08-23 18:52:16.792 +05:30 [INF] HTTP GET /api/questions responded 401 in 13.2131 ms
+2025-08-23 18:56:50.131 +05:30 [INF] HTTP GET /api/auth/whoami responded 404 in 0.7376 ms
+2025-08-23 18:57:28.392 +05:30 [INF] HTTP GET /api/questions responded 401 in 4.6452 ms
+2025-08-23 18:58:34.515 +05:30 [INF] HTTP GET /api/aiproviders responded 401 in 1.8307 ms
+2025-08-23 18:59:48.135 +05:30 [INF] HTTP GET /api/questions responded 401 in 0.5779 ms
+2025-08-23 18:59:51.128 +05:30 [INF] HTTP GET /api/questions responded 401 in 0.2430 ms
+2025-08-23 19:07:02.223 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 19:07:02.291 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 19:07:03.418 +05:30 [INF] HTTP GET / responded 404 in 22.2705 ms
+2025-08-23 19:08:38.564 +05:30 [INF] HTTP GET /swagger. responded 404 in 2.3781 ms
+2025-08-23 19:08:44.392 +05:30 [INF] HTTP GET /swagger responded 301 in 0.3932 ms
+2025-08-23 19:08:44.510 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 99.6897 ms
+2025-08-23 19:08:44.628 +05:30 [INF] HTTP GET /swagger/index.js responded 200 in 33.5551 ms
+2025-08-23 19:08:44.669 +05:30 [INF] HTTP GET /swagger/index.css responded 200 in 114.0712 ms
+2025-08-23 19:08:44.731 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 175.2807 ms
+2025-08-23 19:08:44.738 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 182.7704 ms
+2025-08-23 19:08:44.778 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 223.1852 ms
+2025-08-23 19:08:44.983 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 0.7542 ms
+2025-08-23 19:08:45.024 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 69.1433 ms
+2025-08-23 19:09:22.031 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 2681.3256 ms
+2025-08-23 19:10:05.047 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 2345.6899 ms
+2025-08-23 19:25:32.556 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 19:25:32.721 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 19:25:33.779 +05:30 [INF] HTTP GET / responded 404 in 23.3837 ms
+2025-08-23 22:10:04.606 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 22:10:04.686 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 22:10:06.105 +05:30 [INF] HTTP GET / responded 404 in 41.7236 ms
+2025-08-23 22:13:12.918 +05:30 [INF] HTTP GET /api/aiproviders responded 302 in 33.4190 ms
+2025-08-23 22:13:12.929 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.4042 ms
+2025-08-23 22:14:05.982 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 2620.7903 ms
+2025-08-23 22:14:06.136 +05:30 [INF] HTTP GET /api/questions responded 302 in 3.4063 ms
+2025-08-23 22:14:06.142 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.1022 ms
+2025-08-23 22:14:25.568 +05:30 [INF] HTTP GET /api/questions responded 302 in 2.4526 ms
+2025-08-23 22:14:25.571 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.0938 ms
+2025-08-23 22:14:52.281 +05:30 [INF] HTTP GET /api/aiproviders responded 302 in 0.6471 ms
+2025-08-23 22:14:52.297 +05:30 [INF] HTTP GET /Account/Login responded 404 in 1.9820 ms
+2025-08-23 22:32:51.106 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 22:32:51.148 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 22:32:52.287 +05:30 [INF] HTTP GET / responded 404 in 29.3635 ms
+2025-08-23 22:33:07.709 +05:30 [INF] HTTP GET /api/questions responded 302 in 49.4133 ms
+2025-08-23 22:33:07.723 +05:30 [INF] HTTP GET /Account/Login responded 404 in 0.9624 ms
+2025-08-23 22:38:11.341 +05:30 [INF] AutoMapper: 13.0.0.0
+2025-08-23 22:38:11.389 +05:30 [INF] EF Core: 8.0.8.0
+2025-08-23 22:38:12.764 +05:30 [INF] HTTP GET / responded 404 in 21.8139 ms
